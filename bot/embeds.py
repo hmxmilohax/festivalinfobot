@@ -83,21 +83,21 @@ class SearchEmbedHandler:
         # ----------
         
         # Difficulty bars
-        vocals_diff = track['in'].get('vl', -1)
-        guitar_diff = track['in'].get('gr', -1)
-        bass_diff = track['in'].get('ba', -1)
-        drums_diff = track['in'].get('ds', -1)
-        # pro_vocals_diff = track['in'].get('pv', 0)
-        pro_guitar_diff = track['in'].get('pg', -1)
-        pro_bass_diff = track['in'].get('pb', -1)
-        pro_drums_diff = track['in'].get('pd', -1)
-        band_diff = track['in'].get('bd', -1) # apparently bd is placeholder for pro vocals
-        # if it is instrumental only, band_diff = 99
-        is_instrumental = False
-        if band_diff == 99:
-            # makes sure we dont count it in
-            band_diff = -1
-            is_instrumental = True
+        def get_diff(key):
+            diff = track['in'].get(key, -1)
+            return -1 if diff == 99 else diff
+
+        vocals_diff = get_diff('vl')
+        guitar_diff = get_diff('gr')
+        bass_diff = get_diff('ba')
+        drums_diff = get_diff('ds')
+        # pro_vocals_diff = get_diff('pv')
+        pro_guitar_diff = get_diff('pg')
+        pro_bass_diff = get_diff('pb')
+        pro_drums_diff = get_diff('pd')
+        band_diff = get_diff('bd') # apparently bd is placeholder for pro vocals
+        # if it is instrumental only, band_diff = -1 (or 99)
+        is_instrumental = band_diff == -1
 
         midi_tool = MidiArchiveTools()
         # user_id = track.get('ry', 2025)
