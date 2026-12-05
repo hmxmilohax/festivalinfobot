@@ -127,15 +127,15 @@ class SearchEmbedHandler:
 
         # average diff
         difficulties_array = [
-            vocals_diff, guitar_diff,
-            bass_diff, drums_diff,
-            pro_guitar_diff, pro_bass_diff, 
-            pro_drums_diff
+            d for d in (
+                vocals_diff, guitar_diff,
+                bass_diff, drums_diff,
+                pro_guitar_diff, pro_bass_diff,
+                pro_drums_diff, band_diff
+            ) if d != -1
         ]
-        if band_diff != -1:
-            difficulties_array.append(band_diff)
 
-        avg_diff = numpy.average(difficulties_array)+1
+        avg_diff = (numpy.average(difficulties_array) + 1) if difficulties_array else 0
 
         # embed.add_field(name="Avg. Difficulty", value=f'{round(avg_diff, 2)}/7 (`{constants.generate_difficulty_bar(int(avg_diff - 1))}`)')
         # embed.add_field(name="Med. Difficulty", value=f'{med_diff}/7 (`{constants.generate_difficulty_bar(int(med_diff - 1))}`)')
