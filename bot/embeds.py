@@ -141,19 +141,18 @@ class SearchEmbedHandler:
         # embed.add_field(name="Med. Difficulty", value=f'{med_diff}/7 (`{constants.generate_difficulty_bar(int(med_diff - 1))}`)')
         a = round(avg_diff, 1)
 
-        karaoke_diff_bar = "N/A"
-        if band_diff != -1:
-            karaoke_diff_bar = constants.generate_difficulty_bar(band_diff)
+        def diff_bar(diff):
+            return "N/A" if diff == -1 else constants.generate_difficulty_bar(diff)
 
         difficulties = (
-            f"Karaoke:    {karaoke_diff_bar}\n"
-            f"Lead:       {constants.generate_difficulty_bar(guitar_diff)}\n"
-            f"Bass:       {constants.generate_difficulty_bar(bass_diff)}\n"
-            f"Drums:      {constants.generate_difficulty_bar(drums_diff)}\n"
-            f"Tap Vocals: {constants.generate_difficulty_bar(vocals_diff)}\n"
-            f"Pro Lead:   {constants.generate_difficulty_bar(pro_guitar_diff)}\n"
-            f"Pro Bass:   {constants.generate_difficulty_bar(pro_bass_diff)}\n"
-            f"Pro Drums:  {constants.generate_difficulty_bar(pro_drums_diff)}\n"
+            f"Karaoke:    {diff_bar(band_diff)}\n"
+            f"Lead:       {diff_bar(guitar_diff)}\n"
+            f"Bass:       {diff_bar(bass_diff)}\n"
+            f"Drums:      {diff_bar(drums_diff)}\n"
+            f"Tap Vocals: {diff_bar(vocals_diff)}\n"
+            f"Pro Lead:   {diff_bar(pro_guitar_diff)}\n"
+            f"Pro Bass:   {diff_bar(pro_bass_diff)}\n"
+            f"Pro Drums:  {diff_bar(pro_drums_diff)}\n"
             f"Average {a} {constants.generate_difficulty_bar(int(avg_diff - 1))}"
         )
 
