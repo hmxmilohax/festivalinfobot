@@ -18,12 +18,24 @@ class WeeklySongsDisplay(discord.ui.Container):
     def __init__(self, tracks):
         super().__init__(accent_colour=constants.ACCENT_COLOUR) # im not sure how this is valid at all but in the end its python so whatever
         self.page = 0
-        self.per_page = 3
-        self.track_page_items: list[discord.ui.Section] = []
-        self.track_separators: list[discord.ui.Separator] = []
+        self.per_page = 10
+        self.track_page_items: list[discord.ui.TextDisplay] = []
+        # self.track_separators: list[discord.ui.Separator] = []
         self.tracks = tracks
+        if self.tracks:
+            # sort the tracks by whether they are spotlight or not
+            self.tracks.sort(key=lambda x: x['metadata']['track']['tt'])
+            self.tracks.sort(key=lambda x: x['in_spotlight'], reverse=True)
+            # sort by alphabetical order
 
-        self.add_item(discord.ui.TextDisplay("# Weekly Rotation Jam Tracks"))
+        self.add_item(
+            discord.ui.Section(
+                "# Rotation Jam Tracks",
+                f"## Total: {len(self.tracks)}",
+                accessory=discord.ui.Thumbnail(f"attachment://{constants.KEYART_FNAME}")
+            )
+        )
+
         self.add_item(discord.ui.Separator(visible=True, spacing=discord.SeparatorSpacing.small))
 
         self.credits = [
@@ -35,8 +47,8 @@ class WeeklySongsDisplay(discord.ui.Container):
         for item in self.track_page_items:
             self.remove_item(item)
 
-        for item in self.track_separators:
-            self.remove_item(item)
+        # for item in self.track_separators:
+        #     self.remove_item(item)
 
         for item in self.credits:
             self.remove_item(item)
@@ -50,6 +62,7 @@ class WeeklySongsDisplay(discord.ui.Container):
             return
         
         for track_data in current_tracks:
+            track_index = self.tracks.index(track_data) + 1
             track_metadata = track_data['metadata']
             ## ERROR HANDLIN NEEDED HERE
             track = track_metadata['track']
@@ -63,30 +76,23 @@ class WeeklySongsDisplay(discord.ui.Container):
             pro_guitar_diff = track['in'].get('pg', -1)
             pro_bass_diff = track['in'].get('pb', -1)
             pro_drums_diff = track['in'].get('pd', -1)
-            band_diff = track['in'].get('bd', -1)
+            pro_vocals_diff = track['in'].get('bd', -1)
 
-            section = discord.ui.Section(
-                accessory=discord.ui.Thumbnail(media=album_art)
-            ).add_item(
-                f"**{title}** - *{artist}*\n" +
-                f"{constants.LEAD_EMOJI} `{constants.generate_difficulty_bar(guitar_diff)}` " +
-                f"{constants.BASS_EMOJI} `{constants.generate_difficulty_bar(bass_diff)}` \n" +
-                f"{constants.DRUMS_EMOJI} `{constants.generate_difficulty_bar(drums_diff)}` " +
-                f"{constants.VOCALS_EMOJI} `{constants.generate_difficulty_bar(vocals_diff)}`\n" +
-                f"{constants.PRO_LEAD_EMOJI} `{constants.generate_difficulty_bar(pro_guitar_diff)}` " +
-                f"{constants.PRO_BASS_EMOJI} `{constants.generate_difficulty_bar(pro_bass_diff)}` \n" +
-                f"{constants.PRO_DRUMS_EMOJI} `{constants.generate_difficulty_bar(pro_drums_diff)}`" +
-                f"{constants.PRO_VOCALS_EMOJI} `{constants.generate_difficulty_bar(band_diff)}` "
-            )
+            duration = track['dn']
 
-            is_last = (track_data == current_tracks[-1])
+            duration_str = f"{duration//60}:{duration%60:02d}"
 
-            self.track_page_items.append(section)
-            self.add_item(section)
-            if not is_last:
-                separator = discord.ui.Separator(visible=True, spacing=discord.SeparatorSpacing.small)
-                self.track_separators.append(separator)
-                self.add_item(separator)
+            text_display_1 = discord.ui.TextDisplay(f"{track_index}. **{title}** - *{artist}* [{duration_str}]" +
+            f"\n{"✩ Spotlight" if track_data.get('in_spotlight', False) else ""}")
+
+            self.track_page_items.append(text_display_1)
+            self.add_item(text_display_1)
+
+            # is_last = (track_data == current_tracks[-1])
+            # if not is_last:
+            #     separator = discord.ui.Separator(visible=True, spacing=discord.SeparatorSpacing.small)
+            #     self.track_separators.append(separator)
+            #     self.add_item(separator)
 
         for item in self.credits:
             self.add_item(item)
@@ -265,13 +271,11 @@ class RotationHandler:
             return []
         
     async def handle_interaction(self, interaction: discord.Interaction):
-        # tracks = constants.get_jam_tracks() # Fix circular import...
-
         await interaction.response.defer()
         weekly_songs = self.fetch_rotation()
 
         view = WeeklySongsView(weekly_songs, interaction.user.id)
-        view.message = await interaction.edit_original_response(view=view)
+        view.message = await interaction.edit_original_response(view=view, attachments=[discord.File(constants.KEYART_PATH, constants.KEYART_FNAME)])
         
 class ShopCommandHandler:
     def __init__(self, bot: commands.Bot) -> None:

@@ -614,7 +614,7 @@ class FestivalTracker(commands.AutoShardedBot):
         async def search_command(interaction: discord.Interaction, query:str, advanced:bool = False):
             await self.search_handler.handle_interaction(interaction=interaction, query=query, advanced=advanced)
 
-        @self.tree.command(name="weekly", description="Display the tracks currently in weekly rotation.")
+        @self.tree.command(name="rotation", description="Display the tracks currently in rotation.")
         @app_commands.allowed_installs(guilds=True, users=True)
         @app_commands.allowed_contexts(guilds=True, dms=True, private_channels=True)
         async def daily_command(interaction: discord.Interaction):
