@@ -150,6 +150,16 @@ class BestsellersRenderer:
                         'expiry_date': expiry_date
                     })
 
+                # global list
+                if key == 'bestsellers_list':
+                    offer_list = bestsellers_data[key]['offer_list']
+                    expiry_date = bestsellers_data[key]['expiry_date']
+                    bestsellers_countries.append({
+                        'country_code': 'UN',
+                        'offer_list': offer_list,
+                        'expiry_date': expiry_date
+                    })
+
             # flip into a per offer id and countries
             per_offer_id = {}
 

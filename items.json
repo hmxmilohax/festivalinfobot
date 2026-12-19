@@ -1,0 +1,1003 @@
+{
+    "items": [
+        {
+            "type": "multi_item_showcase_product",
+            "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/9332a8683e61968b/renderimage_0.png",
+            "background_image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+            "bundle_colour_1": "#10D8E0",
+            "bundle_colour_2": "#0AB8D0",
+            "bundle_images": [
+                "https://fortnite-api.com/images/cosmetics/instruments/sparks_peonypizza_mic/large.png",
+                "https://cdn.fortnite-api.com/tracks/b0a043a9cc2b61f9.jpg"
+            ],
+            "bundle_name": "Cap\u2019n Hatsune Miku Bundle",
+            "name": "Miku's Mic",
+            "subtitle": "Microphone",
+            "remaining": 1,
+            "icon": "data:image/svg+xml,%3C%3Fxml%20version%3D%221.0%22%20encoding%3D%22utf-8%22%3F%3E%3C!--%20License%3A%20MIT.%20Made%20by%20Diemen%20Design%3A%20https%3A%2F%2Fgithub.com%2FDiemenDesign%2FLibreICONS%20--%3E%3Csvg%20fill%3D%22%23000000%22%20width%3D%22800px%22%20height%3D%22800px%22%20viewBox%3D%220%200%2014%2014%22%20role%3D%22img%22%20focusable%3D%22false%22%20aria-hidden%3D%22true%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cpath%20fill%3D%22%23fff%22%20d%3D%22M%2012.941406%2C5.32656%2011.755469%2C1.76875%20C%2011.603125%2C1.30937%2011.174219%2C1%2010.689063%2C1%20L%207.375%2C1%20l%200%2C4.5%205.594531%2C0%20c%20-0.0094%2C-0.0586%20-0.0094%2C-0.11719%20-0.02812%2C-0.17344%20z%20M%206.625%2C1%203.3109375%2C1%20C%202.8257812%2C1%202.396875%2C1.30937%202.2445312%2C1.76875%20L%201.0585937%2C5.32656%20C%201.0398437%2C5.38286%201.0398437%2C5.44141%201.0304687%2C5.5%20L%206.625%2C5.5%206.625%2C1%20Z%20M%201%2C6.25%201%2C11.875%20C%201%2C12.49609%201.5039062%2C13%202.125%2C13%20l%209.75%2C0%20C%2012.496094%2C13%2013%2C12.49609%2013%2C11.875%20l%200%2C-5.625%20-12%2C0%20z%22%2F%3E%3C%2Fsvg%3E",
+            "countries": [
+                {
+                    "code": "NE",
+                    "rank": 1
+                },
+                {
+                    "code": "KY",
+                    "rank": 1
+                },
+                {
+                    "code": "DZ",
+                    "rank": 3
+                },
+                {
+                    "code": "MQ",
+                    "rank": 3
+                },
+                {
+                    "code": "RE",
+                    "rank": 4
+                },
+                {
+                    "code": "MY",
+                    "rank": 4
+                },
+                {
+                    "code": "PA",
+                    "rank": 4
+                },
+                {
+                    "code": "BH",
+                    "rank": 4
+                },
+                {
+                    "code": "RU",
+                    "rank": 5
+                },
+                {
+                    "code": "KZ",
+                    "rank": 6
+                },
+                {
+                    "code": "CR",
+                    "rank": 6
+                },
+                {
+                    "code": "PH",
+                    "rank": 7
+                },
+                {
+                    "code": "MA",
+                    "rank": 8
+                },
+                {
+                    "code": "DO",
+                    "rank": 8
+                },
+                {
+                    "code": "IE",
+                    "rank": 8
+                },
+                {
+                    "code": "UY",
+                    "rank": 9
+                },
+                {
+                    "code": "TM",
+                    "rank": 10
+                },
+                {
+                    "code": "NI",
+                    "rank": 10
+                },
+                {
+                    "code": "AT",
+                    "rank": 10
+                },
+                {
+                    "code": "BE",
+                    "rank": 10
+                },
+                {
+                    "code": "VE",
+                    "rank": 10
+                }
+            ]
+        },
+        {
+            "type": "solo_showcase_product",
+            "image": "https://cdn.fortnite-api.com/tracks/5813dea3e706e349.jpg",
+            "background_image": null,
+            "name": "World Is Mine",
+            "subtitle": "ryo (supercell) ft. Hatsune Miku",
+            "icon": "data:image/svg+xml,%3C%3Fxml%20version%3D%221.0%22%20encoding%3D%22utf-8%22%3F%3E%3C!DOCTYPE%20svg%20PUBLIC%20%22-%2F%2FW3C%2F%2FDTD%20SVG%201.1%2F%2FEN%22%20%22http%3A%2F%2Fwww.w3.org%2FGraphics%2FSVG%2F1.1%2FDTD%2Fsvg11.dtd%22%3E%3C!--%20License%3A%20MIT.%20Made%20by%20elusiveicons%3A%20https%3A%2F%2Felusiveicons.com%20--%3E%3Csvg%20version%3D%221.1%22%20id%3D%22svg2%22%20xmlns%3Adc%3D%22http%3A%2F%2Fpurl.org%2Fdc%2Felements%2F1.1%2F%22%20xmlns%3Acc%3D%22http%3A%2F%2Fcreativecommons.org%2Fns%23%22%20xmlns%3Ardf%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2F02%2F22-rdf-syntax-ns%23%22%20xmlns%3Asvg%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Asodipodi%3D%22http%3A%2F%2Fsodipodi.sourceforge.net%2FDTD%2Fsodipodi-0.dtd%22%20xmlns%3Ainkscape%3D%22http%3A%2F%2Fwww.inkscape.org%2Fnamespaces%2Finkscape%22%20sodipodi%3Adocname%3D%22music.svg%22%20inkscape%3Aversion%3D%220.48.4%20r9939%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Axlink%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2Fxlink%22%20%20width%3D%22800px%22%20height%3D%22800px%22%20viewBox%3D%220%200%201200%201200%22%20enable-background%3D%22new%200%200%201200%201200%22%20xml%3Aspace%3D%22preserve%22%3E%3Cpath%20id%3D%22path14742%22%20fill%3D%22%23fff%22%20inkscape%3Aconnector-curvature%3D%220%22%20d%3D%22M364.798%2C80.329l-30.419%2C790.778c-40.935-21.007-92.292-30.096-146.179-22.449C72.007%2C865.114-11.66%2C952.766%2C1.33%2C1044.407c12.992%2C91.647%2C117.714%2C152.585%2C233.902%2C136.124c103.119-14.613%2C180.524-85.303%2C187.557-165.075l0.022%2C0.045c0.016-0.181%2C0.026-0.452%2C0.042-0.656c0.173-2.026%2C0.271-4.08%2C0.346-6.119c4.327-82.368%2C30.815-708.026%2C30.815-708.026l652.416-67.219l-29.467%2C563.479c-41.867-23.303-95.68-33.684-152.264-25.665c-116.192%2C16.473-199.854%2C104.105-186.863%2C195.759c12.986%2C91.639%2C117.709%2C152.587%2C233.901%2C136.107c105.313-14.906%2C183.777-88.319%2C187.895-170.171l0.05-0.05C1161.89%2C896.157%2C1198.7%2C46.799%2C1200%2C16.784L364.798%2C80.329z%22%2F%3E%3C%2Fsvg%3E",
+            "countries": [
+                {
+                    "code": "RE",
+                    "rank": 6
+                }
+            ]
+        },
+        {
+            "type": "solo_showcase_product",
+            "image": "https://cdn.fortnite-api.com/tracks/7cd2868e71762f85.jpg",
+            "background_image": null,
+            "name": "BIBBIDIBA",
+            "subtitle": "Hoshimachi Suisei",
+            "icon": "data:image/svg+xml,%3C%3Fxml%20version%3D%221.0%22%20encoding%3D%22utf-8%22%3F%3E%3C!DOCTYPE%20svg%20PUBLIC%20%22-%2F%2FW3C%2F%2FDTD%20SVG%201.1%2F%2FEN%22%20%22http%3A%2F%2Fwww.w3.org%2FGraphics%2FSVG%2F1.1%2FDTD%2Fsvg11.dtd%22%3E%3C!--%20License%3A%20MIT.%20Made%20by%20elusiveicons%3A%20https%3A%2F%2Felusiveicons.com%20--%3E%3Csvg%20version%3D%221.1%22%20id%3D%22svg2%22%20xmlns%3Adc%3D%22http%3A%2F%2Fpurl.org%2Fdc%2Felements%2F1.1%2F%22%20xmlns%3Acc%3D%22http%3A%2F%2Fcreativecommons.org%2Fns%23%22%20xmlns%3Ardf%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2F02%2F22-rdf-syntax-ns%23%22%20xmlns%3Asvg%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Asodipodi%3D%22http%3A%2F%2Fsodipodi.sourceforge.net%2FDTD%2Fsodipodi-0.dtd%22%20xmlns%3Ainkscape%3D%22http%3A%2F%2Fwww.inkscape.org%2Fnamespaces%2Finkscape%22%20sodipodi%3Adocname%3D%22music.svg%22%20inkscape%3Aversion%3D%220.48.4%20r9939%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Axlink%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2Fxlink%22%20%20width%3D%22800px%22%20height%3D%22800px%22%20viewBox%3D%220%200%201200%201200%22%20enable-background%3D%22new%200%200%201200%201200%22%20xml%3Aspace%3D%22preserve%22%3E%3Cpath%20id%3D%22path14742%22%20fill%3D%22%23fff%22%20inkscape%3Aconnector-curvature%3D%220%22%20d%3D%22M364.798%2C80.329l-30.419%2C790.778c-40.935-21.007-92.292-30.096-146.179-22.449C72.007%2C865.114-11.66%2C952.766%2C1.33%2C1044.407c12.992%2C91.647%2C117.714%2C152.585%2C233.902%2C136.124c103.119-14.613%2C180.524-85.303%2C187.557-165.075l0.022%2C0.045c0.016-0.181%2C0.026-0.452%2C0.042-0.656c0.173-2.026%2C0.271-4.08%2C0.346-6.119c4.327-82.368%2C30.815-708.026%2C30.815-708.026l652.416-67.219l-29.467%2C563.479c-41.867-23.303-95.68-33.684-152.264-25.665c-116.192%2C16.473-199.854%2C104.105-186.863%2C195.759c12.986%2C91.639%2C117.709%2C152.587%2C233.901%2C136.107c105.313-14.906%2C183.777-88.319%2C187.895-170.171l0.05-0.05C1161.89%2C896.157%2C1198.7%2C46.799%2C1200%2C16.784L364.798%2C80.329z%22%2F%3E%3C%2Fsvg%3E",
+            "countries": [
+                {
+                    "code": "TN",
+                    "rank": 4
+                }
+            ]
+        },
+        {
+            "type": "multi_item_showcase_product",
+            "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/71a72092e86a6f92/renderimage_0.png",
+            "background_image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+            "bundle_colour_1": "#B93034",
+            "bundle_colour_2": "#3C0002",
+            "bundle_images": [
+                "https://fortnite-api.com/images/cosmetics/instruments/sparks_tonicmailweb_mic/large.png"
+            ],
+            "bundle_name": "A$AP Rocky Bundle",
+            "name": "Rocky's BOOM Mic",
+            "subtitle": "Microphone",
+            "remaining": 0,
+            "icon": "data:image/svg+xml,%3C%3Fxml%20version%3D%221.0%22%20encoding%3D%22utf-8%22%3F%3E%3C!--%20License%3A%20MIT.%20Made%20by%20Diemen%20Design%3A%20https%3A%2F%2Fgithub.com%2FDiemenDesign%2FLibreICONS%20--%3E%3Csvg%20fill%3D%22%23000000%22%20width%3D%22800px%22%20height%3D%22800px%22%20viewBox%3D%220%200%2014%2014%22%20role%3D%22img%22%20focusable%3D%22false%22%20aria-hidden%3D%22true%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cpath%20fill%3D%22%23fff%22%20d%3D%22M%2012.941406%2C5.32656%2011.755469%2C1.76875%20C%2011.603125%2C1.30937%2011.174219%2C1%2010.689063%2C1%20L%207.375%2C1%20l%200%2C4.5%205.594531%2C0%20c%20-0.0094%2C-0.0586%20-0.0094%2C-0.11719%20-0.02812%2C-0.17344%20z%20M%206.625%2C1%203.3109375%2C1%20C%202.8257812%2C1%202.396875%2C1.30937%202.2445312%2C1.76875%20L%201.0585937%2C5.32656%20C%201.0398437%2C5.38286%201.0398437%2C5.44141%201.0304687%2C5.5%20L%206.625%2C5.5%206.625%2C1%20Z%20M%201%2C6.25%201%2C11.875%20C%201%2C12.49609%201.5039062%2C13%202.125%2C13%20l%209.75%2C0%20C%2012.496094%2C13%2013%2C12.49609%2013%2C11.875%20l%200%2C-5.625%20-12%2C0%20z%22%2F%3E%3C%2Fsvg%3E",
+            "countries": [
+                {
+                    "code": "NG",
+                    "rank": 1
+                },
+                {
+                    "code": "BB",
+                    "rank": 1
+                },
+                {
+                    "code": "OM",
+                    "rank": 1
+                },
+                {
+                    "code": "RO",
+                    "rank": 6
+                },
+                {
+                    "code": "PA",
+                    "rank": 9
+                }
+            ]
+        },
+        {
+            "type": "solo_showcase_product",
+            "image": "https://cdn.fortnite-api.com/tracks/1275ee566e69ded2.jpg",
+            "background_image": null,
+            "name": "In The End",
+            "subtitle": "Linkin Park",
+            "icon": "data:image/svg+xml,%3C%3Fxml%20version%3D%221.0%22%20encoding%3D%22utf-8%22%3F%3E%3C!DOCTYPE%20svg%20PUBLIC%20%22-%2F%2FW3C%2F%2FDTD%20SVG%201.1%2F%2FEN%22%20%22http%3A%2F%2Fwww.w3.org%2FGraphics%2FSVG%2F1.1%2FDTD%2Fsvg11.dtd%22%3E%3C!--%20License%3A%20MIT.%20Made%20by%20elusiveicons%3A%20https%3A%2F%2Felusiveicons.com%20--%3E%3Csvg%20version%3D%221.1%22%20id%3D%22svg2%22%20xmlns%3Adc%3D%22http%3A%2F%2Fpurl.org%2Fdc%2Felements%2F1.1%2F%22%20xmlns%3Acc%3D%22http%3A%2F%2Fcreativecommons.org%2Fns%23%22%20xmlns%3Ardf%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2F02%2F22-rdf-syntax-ns%23%22%20xmlns%3Asvg%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Asodipodi%3D%22http%3A%2F%2Fsodipodi.sourceforge.net%2FDTD%2Fsodipodi-0.dtd%22%20xmlns%3Ainkscape%3D%22http%3A%2F%2Fwww.inkscape.org%2Fnamespaces%2Finkscape%22%20sodipodi%3Adocname%3D%22music.svg%22%20inkscape%3Aversion%3D%220.48.4%20r9939%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Axlink%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2Fxlink%22%20%20width%3D%22800px%22%20height%3D%22800px%22%20viewBox%3D%220%200%201200%201200%22%20enable-background%3D%22new%200%200%201200%201200%22%20xml%3Aspace%3D%22preserve%22%3E%3Cpath%20id%3D%22path14742%22%20fill%3D%22%23fff%22%20inkscape%3Aconnector-curvature%3D%220%22%20d%3D%22M364.798%2C80.329l-30.419%2C790.778c-40.935-21.007-92.292-30.096-146.179-22.449C72.007%2C865.114-11.66%2C952.766%2C1.33%2C1044.407c12.992%2C91.647%2C117.714%2C152.585%2C233.902%2C136.124c103.119-14.613%2C180.524-85.303%2C187.557-165.075l0.022%2C0.045c0.016-0.181%2C0.026-0.452%2C0.042-0.656c0.173-2.026%2C0.271-4.08%2C0.346-6.119c4.327-82.368%2C30.815-708.026%2C30.815-708.026l652.416-67.219l-29.467%2C563.479c-41.867-23.303-95.68-33.684-152.264-25.665c-116.192%2C16.473-199.854%2C104.105-186.863%2C195.759c12.986%2C91.639%2C117.709%2C152.587%2C233.901%2C136.107c105.313-14.906%2C183.777-88.319%2C187.895-170.171l0.05-0.05C1161.89%2C896.157%2C1198.7%2C46.799%2C1200%2C16.784L364.798%2C80.329z%22%2F%3E%3C%2Fsvg%3E",
+            "countries": [
+                {
+                    "code": "ST",
+                    "rank": 1
+                },
+                {
+                    "code": "SB",
+                    "rank": 6
+                }
+            ]
+        },
+        {
+            "type": "solo_showcase_product",
+            "image": "https://cdn.fortnite-api.com/tracks/3678021d7024f882.jpg",
+            "background_image": null,
+            "name": "Industry Baby",
+            "subtitle": "Lil Nas X ft. Jack Harlow",
+            "icon": "data:image/svg+xml,%3C%3Fxml%20version%3D%221.0%22%20encoding%3D%22utf-8%22%3F%3E%3C!DOCTYPE%20svg%20PUBLIC%20%22-%2F%2FW3C%2F%2FDTD%20SVG%201.1%2F%2FEN%22%20%22http%3A%2F%2Fwww.w3.org%2FGraphics%2FSVG%2F1.1%2FDTD%2Fsvg11.dtd%22%3E%3C!--%20License%3A%20MIT.%20Made%20by%20elusiveicons%3A%20https%3A%2F%2Felusiveicons.com%20--%3E%3Csvg%20version%3D%221.1%22%20id%3D%22svg2%22%20xmlns%3Adc%3D%22http%3A%2F%2Fpurl.org%2Fdc%2Felements%2F1.1%2F%22%20xmlns%3Acc%3D%22http%3A%2F%2Fcreativecommons.org%2Fns%23%22%20xmlns%3Ardf%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2F02%2F22-rdf-syntax-ns%23%22%20xmlns%3Asvg%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Asodipodi%3D%22http%3A%2F%2Fsodipodi.sourceforge.net%2FDTD%2Fsodipodi-0.dtd%22%20xmlns%3Ainkscape%3D%22http%3A%2F%2Fwww.inkscape.org%2Fnamespaces%2Finkscape%22%20sodipodi%3Adocname%3D%22music.svg%22%20inkscape%3Aversion%3D%220.48.4%20r9939%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Axlink%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2Fxlink%22%20%20width%3D%22800px%22%20height%3D%22800px%22%20viewBox%3D%220%200%201200%201200%22%20enable-background%3D%22new%200%200%201200%201200%22%20xml%3Aspace%3D%22preserve%22%3E%3Cpath%20id%3D%22path14742%22%20fill%3D%22%23fff%22%20inkscape%3Aconnector-curvature%3D%220%22%20d%3D%22M364.798%2C80.329l-30.419%2C790.778c-40.935-21.007-92.292-30.096-146.179-22.449C72.007%2C865.114-11.66%2C952.766%2C1.33%2C1044.407c12.992%2C91.647%2C117.714%2C152.585%2C233.902%2C136.124c103.119-14.613%2C180.524-85.303%2C187.557-165.075l0.022%2C0.045c0.016-0.181%2C0.026-0.452%2C0.042-0.656c0.173-2.026%2C0.271-4.08%2C0.346-6.119c4.327-82.368%2C30.815-708.026%2C30.815-708.026l652.416-67.219l-29.467%2C563.479c-41.867-23.303-95.68-33.684-152.264-25.665c-116.192%2C16.473-199.854%2C104.105-186.863%2C195.759c12.986%2C91.639%2C117.709%2C152.587%2C233.901%2C136.107c105.313-14.906%2C183.777-88.319%2C187.895-170.171l0.05-0.05C1161.89%2C896.157%2C1198.7%2C46.799%2C1200%2C16.784L364.798%2C80.329z%22%2F%3E%3C%2Fsvg%3E",
+            "countries": [
+                {
+                    "code": "ST",
+                    "rank": 3
+                }
+            ]
+        },
+        {
+            "type": "solo_showcase_product",
+            "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/ea7711b30f68f6f8/renderimage_0.png",
+            "background_image": null,
+            "name": "Scott's Bass",
+            "subtitle": "Bass",
+            "icon": "data:image/svg+xml,%3C%3Fxml%20version%3D%221.0%22%20encoding%3D%22utf-8%22%3F%3E%3C!DOCTYPE%20svg%20PUBLIC%20%22-%2F%2FW3C%2F%2FDTD%20SVG%201.1%2F%2FEN%22%20%22http%3A%2F%2Fwww.w3.org%2FGraphics%2FSVG%2F1.1%2FDTD%2Fsvg11.dtd%22%3E%3C!--%20License%3A%20MIT.%20Made%20by%20elusiveicons%3A%20https%3A%2F%2Felusiveicons.com%20--%3E%3Csvg%20version%3D%221.1%22%20id%3D%22svg2%22%20xmlns%3Adc%3D%22http%3A%2F%2Fpurl.org%2Fdc%2Felements%2F1.1%2F%22%20xmlns%3Acc%3D%22http%3A%2F%2Fcreativecommons.org%2Fns%23%22%20xmlns%3Ardf%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2F02%2F22-rdf-syntax-ns%23%22%20xmlns%3Asvg%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Asodipodi%3D%22http%3A%2F%2Fsodipodi.sourceforge.net%2FDTD%2Fsodipodi-0.dtd%22%20xmlns%3Ainkscape%3D%22http%3A%2F%2Fwww.inkscape.org%2Fnamespaces%2Finkscape%22%20sodipodi%3Adocname%3D%22music.svg%22%20inkscape%3Aversion%3D%220.48.4%20r9939%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Axlink%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2Fxlink%22%20%20width%3D%22800px%22%20height%3D%22800px%22%20viewBox%3D%220%200%201200%201200%22%20enable-background%3D%22new%200%200%201200%201200%22%20xml%3Aspace%3D%22preserve%22%3E%3Cpath%20id%3D%22path14742%22%20fill%3D%22%23fff%22%20inkscape%3Aconnector-curvature%3D%220%22%20d%3D%22M364.798%2C80.329l-30.419%2C790.778c-40.935-21.007-92.292-30.096-146.179-22.449C72.007%2C865.114-11.66%2C952.766%2C1.33%2C1044.407c12.992%2C91.647%2C117.714%2C152.585%2C233.902%2C136.124c103.119-14.613%2C180.524-85.303%2C187.557-165.075l0.022%2C0.045c0.016-0.181%2C0.026-0.452%2C0.042-0.656c0.173-2.026%2C0.271-4.08%2C0.346-6.119c4.327-82.368%2C30.815-708.026%2C30.815-708.026l652.416-67.219l-29.467%2C563.479c-41.867-23.303-95.68-33.684-152.264-25.665c-116.192%2C16.473-199.854%2C104.105-186.863%2C195.759c12.986%2C91.639%2C117.709%2C152.587%2C233.901%2C136.107c105.313-14.906%2C183.777-88.319%2C187.895-170.171l0.05-0.05C1161.89%2C896.157%2C1198.7%2C46.799%2C1200%2C16.784L364.798%2C80.329z%22%2F%3E%3C%2Fsvg%3E",
+            "countries": [
+                {
+                    "code": "ST",
+                    "rank": 4
+                }
+            ]
+        },
+        {
+            "type": "solo_showcase_product",
+            "image": "https://cdn.fortnite-api.com/tracks/70bdc600a5bffe34.jpg",
+            "background_image": null,
+            "name": "drop dead",
+            "subtitle": "Olivia Rodrigo",
+            "icon": "data:image/svg+xml,%3C%3Fxml%20version%3D%221.0%22%20encoding%3D%22utf-8%22%3F%3E%3C!DOCTYPE%20svg%20PUBLIC%20%22-%2F%2FW3C%2F%2FDTD%20SVG%201.1%2F%2FEN%22%20%22http%3A%2F%2Fwww.w3.org%2FGraphics%2FSVG%2F1.1%2FDTD%2Fsvg11.dtd%22%3E%3C!--%20License%3A%20MIT.%20Made%20by%20elusiveicons%3A%20https%3A%2F%2Felusiveicons.com%20--%3E%3Csvg%20version%3D%221.1%22%20id%3D%22svg2%22%20xmlns%3Adc%3D%22http%3A%2F%2Fpurl.org%2Fdc%2Felements%2F1.1%2F%22%20xmlns%3Acc%3D%22http%3A%2F%2Fcreativecommons.org%2Fns%23%22%20xmlns%3Ardf%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2F02%2F22-rdf-syntax-ns%23%22%20xmlns%3Asvg%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Asodipodi%3D%22http%3A%2F%2Fsodipodi.sourceforge.net%2FDTD%2Fsodipodi-0.dtd%22%20xmlns%3Ainkscape%3D%22http%3A%2F%2Fwww.inkscape.org%2Fnamespaces%2Finkscape%22%20sodipodi%3Adocname%3D%22music.svg%22%20inkscape%3Aversion%3D%220.48.4%20r9939%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Axlink%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2Fxlink%22%20%20width%3D%22800px%22%20height%3D%22800px%22%20viewBox%3D%220%200%201200%201200%22%20enable-background%3D%22new%200%200%201200%201200%22%20xml%3Aspace%3D%22preserve%22%3E%3Cpath%20id%3D%22path14742%22%20fill%3D%22%23fff%22%20inkscape%3Aconnector-curvature%3D%220%22%20d%3D%22M364.798%2C80.329l-30.419%2C790.778c-40.935-21.007-92.292-30.096-146.179-22.449C72.007%2C865.114-11.66%2C952.766%2C1.33%2C1044.407c12.992%2C91.647%2C117.714%2C152.585%2C233.902%2C136.124c103.119-14.613%2C180.524-85.303%2C187.557-165.075l0.022%2C0.045c0.016-0.181%2C0.026-0.452%2C0.042-0.656c0.173-2.026%2C0.271-4.08%2C0.346-6.119c4.327-82.368%2C30.815-708.026%2C30.815-708.026l652.416-67.219l-29.467%2C563.479c-41.867-23.303-95.68-33.684-152.264-25.665c-116.192%2C16.473-199.854%2C104.105-186.863%2C195.759c12.986%2C91.639%2C117.709%2C152.587%2C233.901%2C136.107c105.313-14.906%2C183.777-88.319%2C187.895-170.171l0.05-0.05C1161.89%2C896.157%2C1198.7%2C46.799%2C1200%2C16.784L364.798%2C80.329z%22%2F%3E%3C%2Fsvg%3E",
+            "countries": [
+                {
+                    "code": "ST",
+                    "rank": 6
+                }
+            ]
+        },
+        {
+            "type": "multi_item_showcase_product",
+            "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/d5ad5f42d4062e78/renderimage_0.png",
+            "background_image": "",
+            "bundle_colour_1": "#8ED1EE",
+            "bundle_colour_2": "#0D74C4",
+            "bundle_images": [
+                "https://fortnite-api.com/images/cosmetics/instruments/sparks_celerystitch_guitar/large.png"
+            ],
+            "bundle_name": "One Piece Bundle",
+            "name": "Straw Hat Guitar",
+            "subtitle": "Guitar",
+            "remaining": 0,
+            "icon": "data:image/svg+xml,%3C%3Fxml%20version%3D%221.0%22%20encoding%3D%22utf-8%22%3F%3E%3C!--%20License%3A%20MIT.%20Made%20by%20Diemen%20Design%3A%20https%3A%2F%2Fgithub.com%2FDiemenDesign%2FLibreICONS%20--%3E%3Csvg%20fill%3D%22%23000000%22%20width%3D%22800px%22%20height%3D%22800px%22%20viewBox%3D%220%200%2014%2014%22%20role%3D%22img%22%20focusable%3D%22false%22%20aria-hidden%3D%22true%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cpath%20fill%3D%22%23fff%22%20d%3D%22M%2012.941406%2C5.32656%2011.755469%2C1.76875%20C%2011.603125%2C1.30937%2011.174219%2C1%2010.689063%2C1%20L%207.375%2C1%20l%200%2C4.5%205.594531%2C0%20c%20-0.0094%2C-0.0586%20-0.0094%2C-0.11719%20-0.02812%2C-0.17344%20z%20M%206.625%2C1%203.3109375%2C1%20C%202.8257812%2C1%202.396875%2C1.30937%202.2445312%2C1.76875%20L%201.0585937%2C5.32656%20C%201.0398437%2C5.38286%201.0398437%2C5.44141%201.0304687%2C5.5%20L%206.625%2C5.5%206.625%2C1%20Z%20M%201%2C6.25%201%2C11.875%20C%201%2C12.49609%201.5039062%2C13%202.125%2C13%20l%209.75%2C0%20C%2012.496094%2C13%2013%2C12.49609%2013%2C11.875%20l%200%2C-5.625%20-12%2C0%20z%22%2F%3E%3C%2Fsvg%3E",
+            "countries": [
+                {
+                    "code": "SG",
+                    "rank": 1
+                },
+                {
+                    "code": "ID",
+                    "rank": 1
+                },
+                {
+                    "code": "PS",
+                    "rank": 1
+                },
+                {
+                    "code": "VN",
+                    "rank": 2
+                },
+                {
+                    "code": "TM",
+                    "rank": 3
+                },
+                {
+                    "code": "CH",
+                    "rank": 3
+                },
+                {
+                    "code": "IS",
+                    "rank": 3
+                },
+                {
+                    "code": "DK",
+                    "rank": 4
+                },
+                {
+                    "code": "US",
+                    "rank": 4
+                },
+                {
+                    "code": "SV",
+                    "rank": 5
+                },
+                {
+                    "code": "PA",
+                    "rank": 5
+                },
+                {
+                    "code": "ES",
+                    "rank": 5
+                },
+                {
+                    "code": "NZ",
+                    "rank": 5
+                },
+                {
+                    "code": "MX",
+                    "rank": 6
+                },
+                {
+                    "code": "BQ",
+                    "rank": 6
+                },
+                {
+                    "code": "CN",
+                    "rank": 7
+                },
+                {
+                    "code": "PY",
+                    "rank": 7
+                },
+                {
+                    "code": "HN",
+                    "rank": 8
+                },
+                {
+                    "code": "WF",
+                    "rank": 8
+                },
+                {
+                    "code": "NU",
+                    "rank": 8
+                },
+                {
+                    "code": "PW",
+                    "rank": 8
+                },
+                {
+                    "code": "IE",
+                    "rank": 9
+                },
+                {
+                    "code": "PR",
+                    "rank": 10
+                },
+                {
+                    "code": "DO",
+                    "rank": 10
+                },
+                {
+                    "code": "PT",
+                    "rank": 10
+                },
+                {
+                    "code": "CA",
+                    "rank": 10
+                },
+                {
+                    "code": "UY",
+                    "rank": 10
+                }
+            ]
+        },
+        {
+            "type": "multi_item_showcase_product",
+            "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/ba6adb5a83d8467e/renderimage_0.png",
+            "background_image": "",
+            "bundle_colour_1": "#e04b87",
+            "bundle_colour_2": "#7f4077",
+            "bundle_images": [
+                "https://fortnite-api.com/images/cosmetics/instruments/sparks_feelunionmoo_mic/large.png",
+                "https://cdn.fortnite-api.com/tracks/5d7ce0400799a13b.jpg",
+                "https://cdn.fortnite-api.com/tracks/a7cfa0bbe7736988.jpg",
+                "https://cdn.fortnite-api.com/tracks/ef26575d917dd606.jpg"
+            ],
+            "bundle_name": "Ironmouse Bundle",
+            "name": "Ironmouse's Bubi Mic",
+            "subtitle": "Microphone",
+            "remaining": 3,
+            "icon": "data:image/svg+xml,%3C%3Fxml%20version%3D%221.0%22%20encoding%3D%22utf-8%22%3F%3E%3C!--%20License%3A%20MIT.%20Made%20by%20Diemen%20Design%3A%20https%3A%2F%2Fgithub.com%2FDiemenDesign%2FLibreICONS%20--%3E%3Csvg%20fill%3D%22%23000000%22%20width%3D%22800px%22%20height%3D%22800px%22%20viewBox%3D%220%200%2014%2014%22%20role%3D%22img%22%20focusable%3D%22false%22%20aria-hidden%3D%22true%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cpath%20fill%3D%22%23fff%22%20d%3D%22M%2012.941406%2C5.32656%2011.755469%2C1.76875%20C%2011.603125%2C1.30937%2011.174219%2C1%2010.689063%2C1%20L%207.375%2C1%20l%200%2C4.5%205.594531%2C0%20c%20-0.0094%2C-0.0586%20-0.0094%2C-0.11719%20-0.02812%2C-0.17344%20z%20M%206.625%2C1%203.3109375%2C1%20C%202.8257812%2C1%202.396875%2C1.30937%202.2445312%2C1.76875%20L%201.0585937%2C5.32656%20C%201.0398437%2C5.38286%201.0398437%2C5.44141%201.0304687%2C5.5%20L%206.625%2C5.5%206.625%2C1%20Z%20M%201%2C6.25%201%2C11.875%20C%201%2C12.49609%201.5039062%2C13%202.125%2C13%20l%209.75%2C0%20C%2012.496094%2C13%2013%2C12.49609%2013%2C11.875%20l%200%2C-5.625%20-12%2C0%20z%22%2F%3E%3C%2Fsvg%3E",
+            "countries": [
+                {
+                    "code": "KR",
+                    "rank": 1
+                },
+                {
+                    "code": "GF",
+                    "rank": 1
+                },
+                {
+                    "code": "PY",
+                    "rank": 1
+                },
+                {
+                    "code": "NI",
+                    "rank": 3
+                },
+                {
+                    "code": "MX",
+                    "rank": 3
+                },
+                {
+                    "code": "CR",
+                    "rank": 3
+                },
+                {
+                    "code": "PA",
+                    "rank": 3
+                },
+                {
+                    "code": "BQ",
+                    "rank": 4
+                },
+                {
+                    "code": "SK",
+                    "rank": 4
+                },
+                {
+                    "code": "RU",
+                    "rank": 4
+                },
+                {
+                    "code": "KW",
+                    "rank": 4
+                },
+                {
+                    "code": "BO",
+                    "rank": 4
+                },
+                {
+                    "code": "PH",
+                    "rank": 5
+                },
+                {
+                    "code": "TR",
+                    "rank": 5
+                },
+                {
+                    "code": "CA",
+                    "rank": 5
+                },
+                {
+                    "code": "GT",
+                    "rank": 6
+                },
+                {
+                    "code": "NL",
+                    "rank": 6
+                },
+                {
+                    "code": "BE",
+                    "rank": 6
+                },
+                {
+                    "code": "US",
+                    "rank": 6
+                },
+                {
+                    "code": "BR",
+                    "rank": 6
+                },
+                {
+                    "code": "UA",
+                    "rank": 7
+                },
+                {
+                    "code": "CN",
+                    "rank": 8
+                },
+                {
+                    "code": "CZ",
+                    "rank": 8
+                },
+                {
+                    "code": "DE",
+                    "rank": 9
+                },
+                {
+                    "code": "NZ",
+                    "rank": 9
+                },
+                {
+                    "code": "CH",
+                    "rank": 10
+                },
+                {
+                    "code": "GB",
+                    "rank": 10
+                },
+                {
+                    "code": "IT",
+                    "rank": 10
+                },
+                {
+                    "code": "AR",
+                    "rank": 10
+                },
+                {
+                    "code": "PE",
+                    "rank": 10
+                }
+            ]
+        },
+        {
+            "type": "multi_item_showcase_product",
+            "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/d74f312d1fe7ac7a/renderimage_0.png",
+            "background_image": "https://fortnite-api.com/images/cosmetics/series/columbusseries.png",
+            "bundle_colour_1": "#000000FF",
+            "bundle_colour_2": "#000000FF",
+            "bundle_images": [
+                "https://fortnite-api.com/images/cosmetics/instruments/sparks_chiliabide_guitar/large.png"
+            ],
+            "bundle_name": "The Mandalorian (Pen & Ink) Bundle",
+            "name": "Modified Beskar Hallikset",
+            "subtitle": "Guitar",
+            "remaining": 0,
+            "icon": "data:image/svg+xml,%3C%3Fxml%20version%3D%221.0%22%20encoding%3D%22utf-8%22%3F%3E%3C!--%20License%3A%20MIT.%20Made%20by%20Diemen%20Design%3A%20https%3A%2F%2Fgithub.com%2FDiemenDesign%2FLibreICONS%20--%3E%3Csvg%20fill%3D%22%23000000%22%20width%3D%22800px%22%20height%3D%22800px%22%20viewBox%3D%220%200%2014%2014%22%20role%3D%22img%22%20focusable%3D%22false%22%20aria-hidden%3D%22true%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cpath%20fill%3D%22%23fff%22%20d%3D%22M%2012.941406%2C5.32656%2011.755469%2C1.76875%20C%2011.603125%2C1.30937%2011.174219%2C1%2010.689063%2C1%20L%207.375%2C1%20l%200%2C4.5%205.594531%2C0%20c%20-0.0094%2C-0.0586%20-0.0094%2C-0.11719%20-0.02812%2C-0.17344%20z%20M%206.625%2C1%203.3109375%2C1%20C%202.8257812%2C1%202.396875%2C1.30937%202.2445312%2C1.76875%20L%201.0585937%2C5.32656%20C%201.0398437%2C5.38286%201.0398437%2C5.44141%201.0304687%2C5.5%20L%206.625%2C5.5%206.625%2C1%20Z%20M%201%2C6.25%201%2C11.875%20C%201%2C12.49609%201.5039062%2C13%202.125%2C13%20l%209.75%2C0%20C%2012.496094%2C13%2013%2C12.49609%2013%2C11.875%20l%200%2C-5.625%20-12%2C0%20z%22%2F%3E%3C%2Fsvg%3E",
+            "countries": [
+                {
+                    "code": "AX",
+                    "rank": 1
+                },
+                {
+                    "code": "PN",
+                    "rank": 1
+                },
+                {
+                    "code": "EE",
+                    "rank": 4
+                },
+                {
+                    "code": "TH",
+                    "rank": 5
+                },
+                {
+                    "code": "KR",
+                    "rank": 5
+                },
+                {
+                    "code": "PH",
+                    "rank": 8
+                },
+                {
+                    "code": "QA",
+                    "rank": 8
+                }
+            ]
+        },
+        {
+            "type": "solo_showcase_product",
+            "image": "https://cdn.fortnite-api.com/tracks/05417f360116136c.jpg",
+            "background_image": null,
+            "name": "EARFQUAKE",
+            "subtitle": "Tyler, The Creator",
+            "icon": "data:image/svg+xml,%3C%3Fxml%20version%3D%221.0%22%20encoding%3D%22utf-8%22%3F%3E%3C!DOCTYPE%20svg%20PUBLIC%20%22-%2F%2FW3C%2F%2FDTD%20SVG%201.1%2F%2FEN%22%20%22http%3A%2F%2Fwww.w3.org%2FGraphics%2FSVG%2F1.1%2FDTD%2Fsvg11.dtd%22%3E%3C!--%20License%3A%20MIT.%20Made%20by%20elusiveicons%3A%20https%3A%2F%2Felusiveicons.com%20--%3E%3Csvg%20version%3D%221.1%22%20id%3D%22svg2%22%20xmlns%3Adc%3D%22http%3A%2F%2Fpurl.org%2Fdc%2Felements%2F1.1%2F%22%20xmlns%3Acc%3D%22http%3A%2F%2Fcreativecommons.org%2Fns%23%22%20xmlns%3Ardf%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2F02%2F22-rdf-syntax-ns%23%22%20xmlns%3Asvg%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Asodipodi%3D%22http%3A%2F%2Fsodipodi.sourceforge.net%2FDTD%2Fsodipodi-0.dtd%22%20xmlns%3Ainkscape%3D%22http%3A%2F%2Fwww.inkscape.org%2Fnamespaces%2Finkscape%22%20sodipodi%3Adocname%3D%22music.svg%22%20inkscape%3Aversion%3D%220.48.4%20r9939%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Axlink%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2Fxlink%22%20%20width%3D%22800px%22%20height%3D%22800px%22%20viewBox%3D%220%200%201200%201200%22%20enable-background%3D%22new%200%200%201200%201200%22%20xml%3Aspace%3D%22preserve%22%3E%3Cpath%20id%3D%22path14742%22%20fill%3D%22%23fff%22%20inkscape%3Aconnector-curvature%3D%220%22%20d%3D%22M364.798%2C80.329l-30.419%2C790.778c-40.935-21.007-92.292-30.096-146.179-22.449C72.007%2C865.114-11.66%2C952.766%2C1.33%2C1044.407c12.992%2C91.647%2C117.714%2C152.585%2C233.902%2C136.124c103.119-14.613%2C180.524-85.303%2C187.557-165.075l0.022%2C0.045c0.016-0.181%2C0.026-0.452%2C0.042-0.656c0.173-2.026%2C0.271-4.08%2C0.346-6.119c4.327-82.368%2C30.815-708.026%2C30.815-708.026l652.416-67.219l-29.467%2C563.479c-41.867-23.303-95.68-33.684-152.264-25.665c-116.192%2C16.473-199.854%2C104.105-186.863%2C195.759c12.986%2C91.639%2C117.709%2C152.587%2C233.901%2C136.107c105.313-14.906%2C183.777-88.319%2C187.895-170.171l0.05-0.05C1161.89%2C896.157%2C1198.7%2C46.799%2C1200%2C16.784L364.798%2C80.329z%22%2F%3E%3C%2Fsvg%3E",
+            "countries": [
+                {
+                    "code": "VN",
+                    "rank": 9
+                }
+            ]
+        },
+        {
+            "type": "multi_item_showcase_product",
+            "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/185816935dcd6e0b/renderimage_0.png",
+            "background_image": "",
+            "bundle_colour_1": "#B20D0D",
+            "bundle_colour_2": "#5F0000",
+            "bundle_images": [
+                "https://fortnite-api.com/images/cosmetics/instruments/sparks_cedarhaze_bass/large.png",
+                "https://fortnite-api.com/images/cosmetics/instruments/sparks_heatervilla_drumkit/large.png",
+                "https://cdn.fortnite-api.com/tracks/524a9b697ce78897.jpg"
+            ],
+            "bundle_name": "Scott Pilgrim Bundle",
+            "name": "Scott's Bass",
+            "subtitle": "Bass",
+            "remaining": 2,
+            "icon": "data:image/svg+xml,%3C%3Fxml%20version%3D%221.0%22%20encoding%3D%22utf-8%22%3F%3E%3C!--%20License%3A%20MIT.%20Made%20by%20Diemen%20Design%3A%20https%3A%2F%2Fgithub.com%2FDiemenDesign%2FLibreICONS%20--%3E%3Csvg%20fill%3D%22%23000000%22%20width%3D%22800px%22%20height%3D%22800px%22%20viewBox%3D%220%200%2014%2014%22%20role%3D%22img%22%20focusable%3D%22false%22%20aria-hidden%3D%22true%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cpath%20fill%3D%22%23fff%22%20d%3D%22M%2012.941406%2C5.32656%2011.755469%2C1.76875%20C%2011.603125%2C1.30937%2011.174219%2C1%2010.689063%2C1%20L%207.375%2C1%20l%200%2C4.5%205.594531%2C0%20c%20-0.0094%2C-0.0586%20-0.0094%2C-0.11719%20-0.02812%2C-0.17344%20z%20M%206.625%2C1%203.3109375%2C1%20C%202.8257812%2C1%202.396875%2C1.30937%202.2445312%2C1.76875%20L%201.0585937%2C5.32656%20C%201.0398437%2C5.38286%201.0398437%2C5.44141%201.0304687%2C5.5%20L%206.625%2C5.5%206.625%2C1%20Z%20M%201%2C6.25%201%2C11.875%20C%201%2C12.49609%201.5039062%2C13%202.125%2C13%20l%209.75%2C0%20C%2012.496094%2C13%2013%2C12.49609%2013%2C11.875%20l%200%2C-5.625%20-12%2C0%20z%22%2F%3E%3C%2Fsvg%3E",
+            "countries": [
+                {
+                    "code": "FM",
+                    "rank": 1
+                },
+                {
+                    "code": "ID",
+                    "rank": 2
+                },
+                {
+                    "code": "BG",
+                    "rank": 8
+                },
+                {
+                    "code": "SV",
+                    "rank": 9
+                }
+            ]
+        },
+        {
+            "type": "multi_item_showcase_product",
+            "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/e5d85ae1a91463b7/renderimage_0.png",
+            "background_image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+            "bundle_colour_1": "#B6CAE5",
+            "bundle_colour_2": "#8380A8",
+            "bundle_images": [
+                "https://fortnite-api.com/images/cosmetics/instruments/sparks_pearltaffy_guitar/large.png",
+                "https://fortnite-api.com/images/cosmetics/instruments/sparks_pearltaffy_mic/large.png",
+                "https://cdn.fortnite-api.com/tracks/81b96835d18e25cd.jpg"
+            ],
+            "bundle_name": "Olivia Rodrigo Bundle",
+            "name": "OR's Guitar",
+            "subtitle": "Guitar",
+            "remaining": 2,
+            "icon": "data:image/svg+xml,%3C%3Fxml%20version%3D%221.0%22%20encoding%3D%22utf-8%22%3F%3E%3C!--%20License%3A%20MIT.%20Made%20by%20Diemen%20Design%3A%20https%3A%2F%2Fgithub.com%2FDiemenDesign%2FLibreICONS%20--%3E%3Csvg%20fill%3D%22%23000000%22%20width%3D%22800px%22%20height%3D%22800px%22%20viewBox%3D%220%200%2014%2014%22%20role%3D%22img%22%20focusable%3D%22false%22%20aria-hidden%3D%22true%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cpath%20fill%3D%22%23fff%22%20d%3D%22M%2012.941406%2C5.32656%2011.755469%2C1.76875%20C%2011.603125%2C1.30937%2011.174219%2C1%2010.689063%2C1%20L%207.375%2C1%20l%200%2C4.5%205.594531%2C0%20c%20-0.0094%2C-0.0586%20-0.0094%2C-0.11719%20-0.02812%2C-0.17344%20z%20M%206.625%2C1%203.3109375%2C1%20C%202.8257812%2C1%202.396875%2C1.30937%202.2445312%2C1.76875%20L%201.0585937%2C5.32656%20C%201.0398437%2C5.38286%201.0398437%2C5.44141%201.0304687%2C5.5%20L%206.625%2C5.5%206.625%2C1%20Z%20M%201%2C6.25%201%2C11.875%20C%201%2C12.49609%201.5039062%2C13%202.125%2C13%20l%209.75%2C0%20C%2012.496094%2C13%2013%2C12.49609%2013%2C11.875%20l%200%2C-5.625%20-12%2C0%20z%22%2F%3E%3C%2Fsvg%3E",
+            "countries": [
+                {
+                    "code": "CY",
+                    "rank": 1
+                },
+                {
+                    "code": "KR",
+                    "rank": 2
+                },
+                {
+                    "code": "GU",
+                    "rank": 2
+                },
+                {
+                    "code": "ID",
+                    "rank": 3
+                },
+                {
+                    "code": "NO",
+                    "rank": 7
+                },
+                {
+                    "code": "SV",
+                    "rank": 8
+                },
+                {
+                    "code": "RS",
+                    "rank": 8
+                },
+                {
+                    "code": "IL",
+                    "rank": 9
+                }
+            ]
+        },
+        {
+            "type": "solo_showcase_product",
+            "image": "https://cdn.fortnite-api.com/tracks/9454f718a0154273.jpg",
+            "background_image": null,
+            "name": "Toxicity",
+            "subtitle": "System Of A Down",
+            "icon": "data:image/svg+xml,%3C%3Fxml%20version%3D%221.0%22%20encoding%3D%22utf-8%22%3F%3E%3C!DOCTYPE%20svg%20PUBLIC%20%22-%2F%2FW3C%2F%2FDTD%20SVG%201.1%2F%2FEN%22%20%22http%3A%2F%2Fwww.w3.org%2FGraphics%2FSVG%2F1.1%2FDTD%2Fsvg11.dtd%22%3E%3C!--%20License%3A%20MIT.%20Made%20by%20elusiveicons%3A%20https%3A%2F%2Felusiveicons.com%20--%3E%3Csvg%20version%3D%221.1%22%20id%3D%22svg2%22%20xmlns%3Adc%3D%22http%3A%2F%2Fpurl.org%2Fdc%2Felements%2F1.1%2F%22%20xmlns%3Acc%3D%22http%3A%2F%2Fcreativecommons.org%2Fns%23%22%20xmlns%3Ardf%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2F02%2F22-rdf-syntax-ns%23%22%20xmlns%3Asvg%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Asodipodi%3D%22http%3A%2F%2Fsodipodi.sourceforge.net%2FDTD%2Fsodipodi-0.dtd%22%20xmlns%3Ainkscape%3D%22http%3A%2F%2Fwww.inkscape.org%2Fnamespaces%2Finkscape%22%20sodipodi%3Adocname%3D%22music.svg%22%20inkscape%3Aversion%3D%220.48.4%20r9939%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Axlink%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2Fxlink%22%20%20width%3D%22800px%22%20height%3D%22800px%22%20viewBox%3D%220%200%201200%201200%22%20enable-background%3D%22new%200%200%201200%201200%22%20xml%3Aspace%3D%22preserve%22%3E%3Cpath%20id%3D%22path14742%22%20fill%3D%22%23fff%22%20inkscape%3Aconnector-curvature%3D%220%22%20d%3D%22M364.798%2C80.329l-30.419%2C790.778c-40.935-21.007-92.292-30.096-146.179-22.449C72.007%2C865.114-11.66%2C952.766%2C1.33%2C1044.407c12.992%2C91.647%2C117.714%2C152.585%2C233.902%2C136.124c103.119-14.613%2C180.524-85.303%2C187.557-165.075l0.022%2C0.045c0.016-0.181%2C0.026-0.452%2C0.042-0.656c0.173-2.026%2C0.271-4.08%2C0.346-6.119c4.327-82.368%2C30.815-708.026%2C30.815-708.026l652.416-67.219l-29.467%2C563.479c-41.867-23.303-95.68-33.684-152.264-25.665c-116.192%2C16.473-199.854%2C104.105-186.863%2C195.759c12.986%2C91.639%2C117.709%2C152.587%2C233.901%2C136.107c105.313-14.906%2C183.777-88.319%2C187.895-170.171l0.05-0.05C1161.89%2C896.157%2C1198.7%2C46.799%2C1200%2C16.784L364.798%2C80.329z%22%2F%3E%3C%2Fsvg%3E",
+            "countries": [
+                {
+                    "code": "GE",
+                    "rank": 8
+                }
+            ]
+        },
+        {
+            "type": "solo_showcase_product",
+            "image": "https://cdn.fortnite-api.com/tracks/45dcbe529aab4260.jpg",
+            "background_image": null,
+            "name": "Wishing Well",
+            "subtitle": "Juice WRLD",
+            "icon": "data:image/svg+xml,%3C%3Fxml%20version%3D%221.0%22%20encoding%3D%22utf-8%22%3F%3E%3C!DOCTYPE%20svg%20PUBLIC%20%22-%2F%2FW3C%2F%2FDTD%20SVG%201.1%2F%2FEN%22%20%22http%3A%2F%2Fwww.w3.org%2FGraphics%2FSVG%2F1.1%2FDTD%2Fsvg11.dtd%22%3E%3C!--%20License%3A%20MIT.%20Made%20by%20elusiveicons%3A%20https%3A%2F%2Felusiveicons.com%20--%3E%3Csvg%20version%3D%221.1%22%20id%3D%22svg2%22%20xmlns%3Adc%3D%22http%3A%2F%2Fpurl.org%2Fdc%2Felements%2F1.1%2F%22%20xmlns%3Acc%3D%22http%3A%2F%2Fcreativecommons.org%2Fns%23%22%20xmlns%3Ardf%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2F02%2F22-rdf-syntax-ns%23%22%20xmlns%3Asvg%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Asodipodi%3D%22http%3A%2F%2Fsodipodi.sourceforge.net%2FDTD%2Fsodipodi-0.dtd%22%20xmlns%3Ainkscape%3D%22http%3A%2F%2Fwww.inkscape.org%2Fnamespaces%2Finkscape%22%20sodipodi%3Adocname%3D%22music.svg%22%20inkscape%3Aversion%3D%220.48.4%20r9939%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Axlink%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2Fxlink%22%20%20width%3D%22800px%22%20height%3D%22800px%22%20viewBox%3D%220%200%201200%201200%22%20enable-background%3D%22new%200%200%201200%201200%22%20xml%3Aspace%3D%22preserve%22%3E%3Cpath%20id%3D%22path14742%22%20fill%3D%22%23fff%22%20inkscape%3Aconnector-curvature%3D%220%22%20d%3D%22M364.798%2C80.329l-30.419%2C790.778c-40.935-21.007-92.292-30.096-146.179-22.449C72.007%2C865.114-11.66%2C952.766%2C1.33%2C1044.407c12.992%2C91.647%2C117.714%2C152.585%2C233.902%2C136.124c103.119-14.613%2C180.524-85.303%2C187.557-165.075l0.022%2C0.045c0.016-0.181%2C0.026-0.452%2C0.042-0.656c0.173-2.026%2C0.271-4.08%2C0.346-6.119c4.327-82.368%2C30.815-708.026%2C30.815-708.026l652.416-67.219l-29.467%2C563.479c-41.867-23.303-95.68-33.684-152.264-25.665c-116.192%2C16.473-199.854%2C104.105-186.863%2C195.759c12.986%2C91.639%2C117.709%2C152.587%2C233.901%2C136.107c105.313-14.906%2C183.777-88.319%2C187.895-170.171l0.05-0.05C1161.89%2C896.157%2C1198.7%2C46.799%2C1200%2C16.784L364.798%2C80.329z%22%2F%3E%3C%2Fsvg%3E",
+            "countries": [
+                {
+                    "code": "TC",
+                    "rank": 4
+                }
+            ]
+        },
+        {
+            "type": "solo_showcase_product",
+            "image": "https://cdn.fortnite-api.com/tracks/ef26575d917dd606.jpg",
+            "background_image": null,
+            "name": "Cry For Me (Wa Wa Wa)",
+            "subtitle": "Ironmouse, Shirobeats, HalaCG ft. Bubi",
+            "icon": "data:image/svg+xml,%3C%3Fxml%20version%3D%221.0%22%20encoding%3D%22utf-8%22%3F%3E%3C!DOCTYPE%20svg%20PUBLIC%20%22-%2F%2FW3C%2F%2FDTD%20SVG%201.1%2F%2FEN%22%20%22http%3A%2F%2Fwww.w3.org%2FGraphics%2FSVG%2F1.1%2FDTD%2Fsvg11.dtd%22%3E%3C!--%20License%3A%20MIT.%20Made%20by%20elusiveicons%3A%20https%3A%2F%2Felusiveicons.com%20--%3E%3Csvg%20version%3D%221.1%22%20id%3D%22svg2%22%20xmlns%3Adc%3D%22http%3A%2F%2Fpurl.org%2Fdc%2Felements%2F1.1%2F%22%20xmlns%3Acc%3D%22http%3A%2F%2Fcreativecommons.org%2Fns%23%22%20xmlns%3Ardf%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2F02%2F22-rdf-syntax-ns%23%22%20xmlns%3Asvg%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Asodipodi%3D%22http%3A%2F%2Fsodipodi.sourceforge.net%2FDTD%2Fsodipodi-0.dtd%22%20xmlns%3Ainkscape%3D%22http%3A%2F%2Fwww.inkscape.org%2Fnamespaces%2Finkscape%22%20sodipodi%3Adocname%3D%22music.svg%22%20inkscape%3Aversion%3D%220.48.4%20r9939%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Axlink%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2Fxlink%22%20%20width%3D%22800px%22%20height%3D%22800px%22%20viewBox%3D%220%200%201200%201200%22%20enable-background%3D%22new%200%200%201200%201200%22%20xml%3Aspace%3D%22preserve%22%3E%3Cpath%20id%3D%22path14742%22%20fill%3D%22%23fff%22%20inkscape%3Aconnector-curvature%3D%220%22%20d%3D%22M364.798%2C80.329l-30.419%2C790.778c-40.935-21.007-92.292-30.096-146.179-22.449C72.007%2C865.114-11.66%2C952.766%2C1.33%2C1044.407c12.992%2C91.647%2C117.714%2C152.585%2C233.902%2C136.124c103.119-14.613%2C180.524-85.303%2C187.557-165.075l0.022%2C0.045c0.016-0.181%2C0.026-0.452%2C0.042-0.656c0.173-2.026%2C0.271-4.08%2C0.346-6.119c4.327-82.368%2C30.815-708.026%2C30.815-708.026l652.416-67.219l-29.467%2C563.479c-41.867-23.303-95.68-33.684-152.264-25.665c-116.192%2C16.473-199.854%2C104.105-186.863%2C195.759c12.986%2C91.639%2C117.709%2C152.587%2C233.901%2C136.107c105.313-14.906%2C183.777-88.319%2C187.895-170.171l0.05-0.05C1161.89%2C896.157%2C1198.7%2C46.799%2C1200%2C16.784L364.798%2C80.329z%22%2F%3E%3C%2Fsvg%3E",
+            "countries": [
+                {
+                    "code": "BZ",
+                    "rank": 6
+                }
+            ]
+        },
+        {
+            "type": "multi_item_showcase_product",
+            "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/0b3f87e30df8d9b5/renderimage_0.png",
+            "background_image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+            "bundle_colour_1": "#58A7F2",
+            "bundle_colour_2": "#3B85F3",
+            "bundle_images": [
+                "https://fortnite-api.com/images/cosmetics/instruments/sparks_flinttwirl_mic/large.png",
+                "https://cdn.fortnite-api.com/tracks/7cd2868e71762f85.jpg",
+                "https://cdn.fortnite-api.com/tracks/c3115d28530a2d34.jpg"
+            ],
+            "bundle_name": "Hoshimachi Suisei Bundle",
+            "name": "Suisei's Penlight Mic",
+            "subtitle": "Microphone",
+            "remaining": 2,
+            "icon": "data:image/svg+xml,%3C%3Fxml%20version%3D%221.0%22%20encoding%3D%22utf-8%22%3F%3E%3C!--%20License%3A%20MIT.%20Made%20by%20Diemen%20Design%3A%20https%3A%2F%2Fgithub.com%2FDiemenDesign%2FLibreICONS%20--%3E%3Csvg%20fill%3D%22%23000000%22%20width%3D%22800px%22%20height%3D%22800px%22%20viewBox%3D%220%200%2014%2014%22%20role%3D%22img%22%20focusable%3D%22false%22%20aria-hidden%3D%22true%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cpath%20fill%3D%22%23fff%22%20d%3D%22M%2012.941406%2C5.32656%2011.755469%2C1.76875%20C%2011.603125%2C1.30937%2011.174219%2C1%2010.689063%2C1%20L%207.375%2C1%20l%200%2C4.5%205.594531%2C0%20c%20-0.0094%2C-0.0586%20-0.0094%2C-0.11719%20-0.02812%2C-0.17344%20z%20M%206.625%2C1%203.3109375%2C1%20C%202.8257812%2C1%202.396875%2C1.30937%202.2445312%2C1.76875%20L%201.0585937%2C5.32656%20C%201.0398437%2C5.38286%201.0398437%2C5.44141%201.0304687%2C5.5%20L%206.625%2C5.5%206.625%2C1%20Z%20M%201%2C6.25%201%2C11.875%20C%201%2C12.49609%201.5039062%2C13%202.125%2C13%20l%209.75%2C0%20C%2012.496094%2C13%2013%2C12.49609%2013%2C11.875%20l%200%2C-5.625%20-12%2C0%20z%22%2F%3E%3C%2Fsvg%3E",
+            "countries": [
+                {
+                    "code": "CN",
+                    "rank": 1
+                },
+                {
+                    "code": "NI",
+                    "rank": 5
+                },
+                {
+                    "code": "NO",
+                    "rank": 9
+                },
+                {
+                    "code": "JP",
+                    "rank": 9
+                },
+                {
+                    "code": "RS",
+                    "rank": 10
+                }
+            ]
+        },
+        {
+            "type": "solo_showcase_product",
+            "image": "https://cdn.fortnite-api.com/tracks/76dc7062d16d5896.jpg",
+            "background_image": null,
+            "name": "The Search",
+            "subtitle": "NF",
+            "icon": "data:image/svg+xml,%3C%3Fxml%20version%3D%221.0%22%20encoding%3D%22utf-8%22%3F%3E%3C!DOCTYPE%20svg%20PUBLIC%20%22-%2F%2FW3C%2F%2FDTD%20SVG%201.1%2F%2FEN%22%20%22http%3A%2F%2Fwww.w3.org%2FGraphics%2FSVG%2F1.1%2FDTD%2Fsvg11.dtd%22%3E%3C!--%20License%3A%20MIT.%20Made%20by%20elusiveicons%3A%20https%3A%2F%2Felusiveicons.com%20--%3E%3Csvg%20version%3D%221.1%22%20id%3D%22svg2%22%20xmlns%3Adc%3D%22http%3A%2F%2Fpurl.org%2Fdc%2Felements%2F1.1%2F%22%20xmlns%3Acc%3D%22http%3A%2F%2Fcreativecommons.org%2Fns%23%22%20xmlns%3Ardf%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2F02%2F22-rdf-syntax-ns%23%22%20xmlns%3Asvg%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Asodipodi%3D%22http%3A%2F%2Fsodipodi.sourceforge.net%2FDTD%2Fsodipodi-0.dtd%22%20xmlns%3Ainkscape%3D%22http%3A%2F%2Fwww.inkscape.org%2Fnamespaces%2Finkscape%22%20sodipodi%3Adocname%3D%22music.svg%22%20inkscape%3Aversion%3D%220.48.4%20r9939%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Axlink%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2Fxlink%22%20%20width%3D%22800px%22%20height%3D%22800px%22%20viewBox%3D%220%200%201200%201200%22%20enable-background%3D%22new%200%200%201200%201200%22%20xml%3Aspace%3D%22preserve%22%3E%3Cpath%20id%3D%22path14742%22%20fill%3D%22%23fff%22%20inkscape%3Aconnector-curvature%3D%220%22%20d%3D%22M364.798%2C80.329l-30.419%2C790.778c-40.935-21.007-92.292-30.096-146.179-22.449C72.007%2C865.114-11.66%2C952.766%2C1.33%2C1044.407c12.992%2C91.647%2C117.714%2C152.585%2C233.902%2C136.124c103.119-14.613%2C180.524-85.303%2C187.557-165.075l0.022%2C0.045c0.016-0.181%2C0.026-0.452%2C0.042-0.656c0.173-2.026%2C0.271-4.08%2C0.346-6.119c4.327-82.368%2C30.815-708.026%2C30.815-708.026l652.416-67.219l-29.467%2C563.479c-41.867-23.303-95.68-33.684-152.264-25.665c-116.192%2C16.473-199.854%2C104.105-186.863%2C195.759c12.986%2C91.639%2C117.709%2C152.587%2C233.901%2C136.107c105.313-14.906%2C183.777-88.319%2C187.895-170.171l0.05-0.05C1161.89%2C896.157%2C1198.7%2C46.799%2C1200%2C16.784L364.798%2C80.329z%22%2F%3E%3C%2Fsvg%3E",
+            "countries": [
+                {
+                    "code": "BB",
+                    "rank": 9
+                }
+            ]
+        },
+        {
+            "type": "solo_showcase_product",
+            "image": "https://cdn.fortnite-api.com/tracks/b50ea9c72098d1c9.jpg",
+            "background_image": null,
+            "name": "Barbarian",
+            "subtitle": "Juice WRLD",
+            "icon": "data:image/svg+xml,%3C%3Fxml%20version%3D%221.0%22%20encoding%3D%22utf-8%22%3F%3E%3C!DOCTYPE%20svg%20PUBLIC%20%22-%2F%2FW3C%2F%2FDTD%20SVG%201.1%2F%2FEN%22%20%22http%3A%2F%2Fwww.w3.org%2FGraphics%2FSVG%2F1.1%2FDTD%2Fsvg11.dtd%22%3E%3C!--%20License%3A%20MIT.%20Made%20by%20elusiveicons%3A%20https%3A%2F%2Felusiveicons.com%20--%3E%3Csvg%20version%3D%221.1%22%20id%3D%22svg2%22%20xmlns%3Adc%3D%22http%3A%2F%2Fpurl.org%2Fdc%2Felements%2F1.1%2F%22%20xmlns%3Acc%3D%22http%3A%2F%2Fcreativecommons.org%2Fns%23%22%20xmlns%3Ardf%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2F02%2F22-rdf-syntax-ns%23%22%20xmlns%3Asvg%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Asodipodi%3D%22http%3A%2F%2Fsodipodi.sourceforge.net%2FDTD%2Fsodipodi-0.dtd%22%20xmlns%3Ainkscape%3D%22http%3A%2F%2Fwww.inkscape.org%2Fnamespaces%2Finkscape%22%20sodipodi%3Adocname%3D%22music.svg%22%20inkscape%3Aversion%3D%220.48.4%20r9939%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Axlink%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2Fxlink%22%20%20width%3D%22800px%22%20height%3D%22800px%22%20viewBox%3D%220%200%201200%201200%22%20enable-background%3D%22new%200%200%201200%201200%22%20xml%3Aspace%3D%22preserve%22%3E%3Cpath%20id%3D%22path14742%22%20fill%3D%22%23fff%22%20inkscape%3Aconnector-curvature%3D%220%22%20d%3D%22M364.798%2C80.329l-30.419%2C790.778c-40.935-21.007-92.292-30.096-146.179-22.449C72.007%2C865.114-11.66%2C952.766%2C1.33%2C1044.407c12.992%2C91.647%2C117.714%2C152.585%2C233.902%2C136.124c103.119-14.613%2C180.524-85.303%2C187.557-165.075l0.022%2C0.045c0.016-0.181%2C0.026-0.452%2C0.042-0.656c0.173-2.026%2C0.271-4.08%2C0.346-6.119c4.327-82.368%2C30.815-708.026%2C30.815-708.026l652.416-67.219l-29.467%2C563.479c-41.867-23.303-95.68-33.684-152.264-25.665c-116.192%2C16.473-199.854%2C104.105-186.863%2C195.759c12.986%2C91.639%2C117.709%2C152.587%2C233.901%2C136.107c105.313-14.906%2C183.777-88.319%2C187.895-170.171l0.05-0.05C1161.89%2C896.157%2C1198.7%2C46.799%2C1200%2C16.784L364.798%2C80.329z%22%2F%3E%3C%2Fsvg%3E",
+            "countries": [
+                {
+                    "code": "KY",
+                    "rank": 10
+                }
+            ]
+        },
+        {
+            "type": "solo_showcase_product",
+            "image": "https://cdn.fortnite-api.com/tracks/d62c58352770f48f.jpg",
+            "background_image": null,
+            "name": "Kiss Me More",
+            "subtitle": "Doja Cat ft. SZA",
+            "icon": "data:image/svg+xml,%3C%3Fxml%20version%3D%221.0%22%20encoding%3D%22utf-8%22%3F%3E%3C!DOCTYPE%20svg%20PUBLIC%20%22-%2F%2FW3C%2F%2FDTD%20SVG%201.1%2F%2FEN%22%20%22http%3A%2F%2Fwww.w3.org%2FGraphics%2FSVG%2F1.1%2FDTD%2Fsvg11.dtd%22%3E%3C!--%20License%3A%20MIT.%20Made%20by%20elusiveicons%3A%20https%3A%2F%2Felusiveicons.com%20--%3E%3Csvg%20version%3D%221.1%22%20id%3D%22svg2%22%20xmlns%3Adc%3D%22http%3A%2F%2Fpurl.org%2Fdc%2Felements%2F1.1%2F%22%20xmlns%3Acc%3D%22http%3A%2F%2Fcreativecommons.org%2Fns%23%22%20xmlns%3Ardf%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2F02%2F22-rdf-syntax-ns%23%22%20xmlns%3Asvg%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Asodipodi%3D%22http%3A%2F%2Fsodipodi.sourceforge.net%2FDTD%2Fsodipodi-0.dtd%22%20xmlns%3Ainkscape%3D%22http%3A%2F%2Fwww.inkscape.org%2Fnamespaces%2Finkscape%22%20sodipodi%3Adocname%3D%22music.svg%22%20inkscape%3Aversion%3D%220.48.4%20r9939%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Axlink%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2Fxlink%22%20%20width%3D%22800px%22%20height%3D%22800px%22%20viewBox%3D%220%200%201200%201200%22%20enable-background%3D%22new%200%200%201200%201200%22%20xml%3Aspace%3D%22preserve%22%3E%3Cpath%20id%3D%22path14742%22%20fill%3D%22%23fff%22%20inkscape%3Aconnector-curvature%3D%220%22%20d%3D%22M364.798%2C80.329l-30.419%2C790.778c-40.935-21.007-92.292-30.096-146.179-22.449C72.007%2C865.114-11.66%2C952.766%2C1.33%2C1044.407c12.992%2C91.647%2C117.714%2C152.585%2C233.902%2C136.124c103.119-14.613%2C180.524-85.303%2C187.557-165.075l0.022%2C0.045c0.016-0.181%2C0.026-0.452%2C0.042-0.656c0.173-2.026%2C0.271-4.08%2C0.346-6.119c4.327-82.368%2C30.815-708.026%2C30.815-708.026l652.416-67.219l-29.467%2C563.479c-41.867-23.303-95.68-33.684-152.264-25.665c-116.192%2C16.473-199.854%2C104.105-186.863%2C195.759c12.986%2C91.639%2C117.709%2C152.587%2C233.901%2C136.107c105.313-14.906%2C183.777-88.319%2C187.895-170.171l0.05-0.05C1161.89%2C896.157%2C1198.7%2C46.799%2C1200%2C16.784L364.798%2C80.329z%22%2F%3E%3C%2Fsvg%3E",
+            "countries": [
+                {
+                    "code": "TF",
+                    "rank": 1
+                }
+            ]
+        },
+        {
+            "type": "solo_showcase_product",
+            "image": "https://cdn.fortnite-api.com/tracks/3ae9af1ce8c4f5cf.jpg",
+            "background_image": null,
+            "name": "Killing In The Name",
+            "subtitle": "Rage Against The Machine",
+            "icon": "data:image/svg+xml,%3C%3Fxml%20version%3D%221.0%22%20encoding%3D%22utf-8%22%3F%3E%3C!DOCTYPE%20svg%20PUBLIC%20%22-%2F%2FW3C%2F%2FDTD%20SVG%201.1%2F%2FEN%22%20%22http%3A%2F%2Fwww.w3.org%2FGraphics%2FSVG%2F1.1%2FDTD%2Fsvg11.dtd%22%3E%3C!--%20License%3A%20MIT.%20Made%20by%20elusiveicons%3A%20https%3A%2F%2Felusiveicons.com%20--%3E%3Csvg%20version%3D%221.1%22%20id%3D%22svg2%22%20xmlns%3Adc%3D%22http%3A%2F%2Fpurl.org%2Fdc%2Felements%2F1.1%2F%22%20xmlns%3Acc%3D%22http%3A%2F%2Fcreativecommons.org%2Fns%23%22%20xmlns%3Ardf%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2F02%2F22-rdf-syntax-ns%23%22%20xmlns%3Asvg%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Asodipodi%3D%22http%3A%2F%2Fsodipodi.sourceforge.net%2FDTD%2Fsodipodi-0.dtd%22%20xmlns%3Ainkscape%3D%22http%3A%2F%2Fwww.inkscape.org%2Fnamespaces%2Finkscape%22%20sodipodi%3Adocname%3D%22music.svg%22%20inkscape%3Aversion%3D%220.48.4%20r9939%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Axlink%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2Fxlink%22%20%20width%3D%22800px%22%20height%3D%22800px%22%20viewBox%3D%220%200%201200%201200%22%20enable-background%3D%22new%200%200%201200%201200%22%20xml%3Aspace%3D%22preserve%22%3E%3Cpath%20id%3D%22path14742%22%20fill%3D%22%23fff%22%20inkscape%3Aconnector-curvature%3D%220%22%20d%3D%22M364.798%2C80.329l-30.419%2C790.778c-40.935-21.007-92.292-30.096-146.179-22.449C72.007%2C865.114-11.66%2C952.766%2C1.33%2C1044.407c12.992%2C91.647%2C117.714%2C152.585%2C233.902%2C136.124c103.119-14.613%2C180.524-85.303%2C187.557-165.075l0.022%2C0.045c0.016-0.181%2C0.026-0.452%2C0.042-0.656c0.173-2.026%2C0.271-4.08%2C0.346-6.119c4.327-82.368%2C30.815-708.026%2C30.815-708.026l652.416-67.219l-29.467%2C563.479c-41.867-23.303-95.68-33.684-152.264-25.665c-116.192%2C16.473-199.854%2C104.105-186.863%2C195.759c12.986%2C91.639%2C117.709%2C152.587%2C233.901%2C136.107c105.313-14.906%2C183.777-88.319%2C187.895-170.171l0.05-0.05C1161.89%2C896.157%2C1198.7%2C46.799%2C1200%2C16.784L364.798%2C80.329z%22%2F%3E%3C%2Fsvg%3E",
+            "countries": [
+                {
+                    "code": "TF",
+                    "rank": 3
+                }
+            ]
+        },
+        {
+            "type": "solo_showcase_product",
+            "image": "https://cdn.fortnite-api.com/tracks/fbf1d5dfae364862.jpg",
+            "background_image": null,
+            "name": "A Thousand Miles",
+            "subtitle": "Vanessa Carlton",
+            "icon": "data:image/svg+xml,%3C%3Fxml%20version%3D%221.0%22%20encoding%3D%22utf-8%22%3F%3E%3C!DOCTYPE%20svg%20PUBLIC%20%22-%2F%2FW3C%2F%2FDTD%20SVG%201.1%2F%2FEN%22%20%22http%3A%2F%2Fwww.w3.org%2FGraphics%2FSVG%2F1.1%2FDTD%2Fsvg11.dtd%22%3E%3C!--%20License%3A%20MIT.%20Made%20by%20elusiveicons%3A%20https%3A%2F%2Felusiveicons.com%20--%3E%3Csvg%20version%3D%221.1%22%20id%3D%22svg2%22%20xmlns%3Adc%3D%22http%3A%2F%2Fpurl.org%2Fdc%2Felements%2F1.1%2F%22%20xmlns%3Acc%3D%22http%3A%2F%2Fcreativecommons.org%2Fns%23%22%20xmlns%3Ardf%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2F02%2F22-rdf-syntax-ns%23%22%20xmlns%3Asvg%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Asodipodi%3D%22http%3A%2F%2Fsodipodi.sourceforge.net%2FDTD%2Fsodipodi-0.dtd%22%20xmlns%3Ainkscape%3D%22http%3A%2F%2Fwww.inkscape.org%2Fnamespaces%2Finkscape%22%20sodipodi%3Adocname%3D%22music.svg%22%20inkscape%3Aversion%3D%220.48.4%20r9939%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Axlink%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2Fxlink%22%20%20width%3D%22800px%22%20height%3D%22800px%22%20viewBox%3D%220%200%201200%201200%22%20enable-background%3D%22new%200%200%201200%201200%22%20xml%3Aspace%3D%22preserve%22%3E%3Cpath%20id%3D%22path14742%22%20fill%3D%22%23fff%22%20inkscape%3Aconnector-curvature%3D%220%22%20d%3D%22M364.798%2C80.329l-30.419%2C790.778c-40.935-21.007-92.292-30.096-146.179-22.449C72.007%2C865.114-11.66%2C952.766%2C1.33%2C1044.407c12.992%2C91.647%2C117.714%2C152.585%2C233.902%2C136.124c103.119-14.613%2C180.524-85.303%2C187.557-165.075l0.022%2C0.045c0.016-0.181%2C0.026-0.452%2C0.042-0.656c0.173-2.026%2C0.271-4.08%2C0.346-6.119c4.327-82.368%2C30.815-708.026%2C30.815-708.026l652.416-67.219l-29.467%2C563.479c-41.867-23.303-95.68-33.684-152.264-25.665c-116.192%2C16.473-199.854%2C104.105-186.863%2C195.759c12.986%2C91.639%2C117.709%2C152.587%2C233.901%2C136.107c105.313-14.906%2C183.777-88.319%2C187.895-170.171l0.05-0.05C1161.89%2C896.157%2C1198.7%2C46.799%2C1200%2C16.784L364.798%2C80.329z%22%2F%3E%3C%2Fsvg%3E",
+            "countries": [
+                {
+                    "code": "TF",
+                    "rank": 5
+                }
+            ]
+        },
+        {
+            "type": "solo_showcase_product",
+            "image": "https://cdn.fortnite-api.com/tracks/297df27761270c8a.jpg",
+            "background_image": null,
+            "name": "The Monorail Song",
+            "subtitle": "The Simpsons",
+            "icon": "data:image/svg+xml,%3C%3Fxml%20version%3D%221.0%22%20encoding%3D%22utf-8%22%3F%3E%3C!DOCTYPE%20svg%20PUBLIC%20%22-%2F%2FW3C%2F%2FDTD%20SVG%201.1%2F%2FEN%22%20%22http%3A%2F%2Fwww.w3.org%2FGraphics%2FSVG%2F1.1%2FDTD%2Fsvg11.dtd%22%3E%3C!--%20License%3A%20MIT.%20Made%20by%20elusiveicons%3A%20https%3A%2F%2Felusiveicons.com%20--%3E%3Csvg%20version%3D%221.1%22%20id%3D%22svg2%22%20xmlns%3Adc%3D%22http%3A%2F%2Fpurl.org%2Fdc%2Felements%2F1.1%2F%22%20xmlns%3Acc%3D%22http%3A%2F%2Fcreativecommons.org%2Fns%23%22%20xmlns%3Ardf%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2F02%2F22-rdf-syntax-ns%23%22%20xmlns%3Asvg%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Asodipodi%3D%22http%3A%2F%2Fsodipodi.sourceforge.net%2FDTD%2Fsodipodi-0.dtd%22%20xmlns%3Ainkscape%3D%22http%3A%2F%2Fwww.inkscape.org%2Fnamespaces%2Finkscape%22%20sodipodi%3Adocname%3D%22music.svg%22%20inkscape%3Aversion%3D%220.48.4%20r9939%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Axlink%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2Fxlink%22%20%20width%3D%22800px%22%20height%3D%22800px%22%20viewBox%3D%220%200%201200%201200%22%20enable-background%3D%22new%200%200%201200%201200%22%20xml%3Aspace%3D%22preserve%22%3E%3Cpath%20id%3D%22path14742%22%20fill%3D%22%23fff%22%20inkscape%3Aconnector-curvature%3D%220%22%20d%3D%22M364.798%2C80.329l-30.419%2C790.778c-40.935-21.007-92.292-30.096-146.179-22.449C72.007%2C865.114-11.66%2C952.766%2C1.33%2C1044.407c12.992%2C91.647%2C117.714%2C152.585%2C233.902%2C136.124c103.119-14.613%2C180.524-85.303%2C187.557-165.075l0.022%2C0.045c0.016-0.181%2C0.026-0.452%2C0.042-0.656c0.173-2.026%2C0.271-4.08%2C0.346-6.119c4.327-82.368%2C30.815-708.026%2C30.815-708.026l652.416-67.219l-29.467%2C563.479c-41.867-23.303-95.68-33.684-152.264-25.665c-116.192%2C16.473-199.854%2C104.105-186.863%2C195.759c12.986%2C91.639%2C117.709%2C152.587%2C233.901%2C136.107c105.313-14.906%2C183.777-88.319%2C187.895-170.171l0.05-0.05C1161.89%2C896.157%2C1198.7%2C46.799%2C1200%2C16.784L364.798%2C80.329z%22%2F%3E%3C%2Fsvg%3E",
+            "countries": [
+                {
+                    "code": "TF",
+                    "rank": 6
+                }
+            ]
+        },
+        {
+            "type": "solo_showcase_product",
+            "image": "https://cdn.fortnite-api.com/tracks/d0b1f705cc774175.jpg",
+            "background_image": null,
+            "name": "From the Start",
+            "subtitle": "Laufey",
+            "icon": "data:image/svg+xml,%3C%3Fxml%20version%3D%221.0%22%20encoding%3D%22utf-8%22%3F%3E%3C!DOCTYPE%20svg%20PUBLIC%20%22-%2F%2FW3C%2F%2FDTD%20SVG%201.1%2F%2FEN%22%20%22http%3A%2F%2Fwww.w3.org%2FGraphics%2FSVG%2F1.1%2FDTD%2Fsvg11.dtd%22%3E%3C!--%20License%3A%20MIT.%20Made%20by%20elusiveicons%3A%20https%3A%2F%2Felusiveicons.com%20--%3E%3Csvg%20version%3D%221.1%22%20id%3D%22svg2%22%20xmlns%3Adc%3D%22http%3A%2F%2Fpurl.org%2Fdc%2Felements%2F1.1%2F%22%20xmlns%3Acc%3D%22http%3A%2F%2Fcreativecommons.org%2Fns%23%22%20xmlns%3Ardf%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2F02%2F22-rdf-syntax-ns%23%22%20xmlns%3Asvg%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Asodipodi%3D%22http%3A%2F%2Fsodipodi.sourceforge.net%2FDTD%2Fsodipodi-0.dtd%22%20xmlns%3Ainkscape%3D%22http%3A%2F%2Fwww.inkscape.org%2Fnamespaces%2Finkscape%22%20sodipodi%3Adocname%3D%22music.svg%22%20inkscape%3Aversion%3D%220.48.4%20r9939%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Axlink%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2Fxlink%22%20%20width%3D%22800px%22%20height%3D%22800px%22%20viewBox%3D%220%200%201200%201200%22%20enable-background%3D%22new%200%200%201200%201200%22%20xml%3Aspace%3D%22preserve%22%3E%3Cpath%20id%3D%22path14742%22%20fill%3D%22%23fff%22%20inkscape%3Aconnector-curvature%3D%220%22%20d%3D%22M364.798%2C80.329l-30.419%2C790.778c-40.935-21.007-92.292-30.096-146.179-22.449C72.007%2C865.114-11.66%2C952.766%2C1.33%2C1044.407c12.992%2C91.647%2C117.714%2C152.585%2C233.902%2C136.124c103.119-14.613%2C180.524-85.303%2C187.557-165.075l0.022%2C0.045c0.016-0.181%2C0.026-0.452%2C0.042-0.656c0.173-2.026%2C0.271-4.08%2C0.346-6.119c4.327-82.368%2C30.815-708.026%2C30.815-708.026l652.416-67.219l-29.467%2C563.479c-41.867-23.303-95.68-33.684-152.264-25.665c-116.192%2C16.473-199.854%2C104.105-186.863%2C195.759c12.986%2C91.639%2C117.709%2C152.587%2C233.901%2C136.107c105.313-14.906%2C183.777-88.319%2C187.895-170.171l0.05-0.05C1161.89%2C896.157%2C1198.7%2C46.799%2C1200%2C16.784L364.798%2C80.329z%22%2F%3E%3C%2Fsvg%3E",
+            "countries": [
+                {
+                    "code": "TF",
+                    "rank": 7
+                }
+            ]
+        },
+        {
+            "type": "solo_showcase_product",
+            "image": "https://cdn.fortnite-api.com/tracks/7b1fe5c2b22fcd6f.jpg",
+            "background_image": null,
+            "name": "I'll Believe in Anything",
+            "subtitle": "Wolf Parade",
+            "icon": "data:image/svg+xml,%3C%3Fxml%20version%3D%221.0%22%20encoding%3D%22utf-8%22%3F%3E%3C!DOCTYPE%20svg%20PUBLIC%20%22-%2F%2FW3C%2F%2FDTD%20SVG%201.1%2F%2FEN%22%20%22http%3A%2F%2Fwww.w3.org%2FGraphics%2FSVG%2F1.1%2FDTD%2Fsvg11.dtd%22%3E%3C!--%20License%3A%20MIT.%20Made%20by%20elusiveicons%3A%20https%3A%2F%2Felusiveicons.com%20--%3E%3Csvg%20version%3D%221.1%22%20id%3D%22svg2%22%20xmlns%3Adc%3D%22http%3A%2F%2Fpurl.org%2Fdc%2Felements%2F1.1%2F%22%20xmlns%3Acc%3D%22http%3A%2F%2Fcreativecommons.org%2Fns%23%22%20xmlns%3Ardf%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2F02%2F22-rdf-syntax-ns%23%22%20xmlns%3Asvg%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Asodipodi%3D%22http%3A%2F%2Fsodipodi.sourceforge.net%2FDTD%2Fsodipodi-0.dtd%22%20xmlns%3Ainkscape%3D%22http%3A%2F%2Fwww.inkscape.org%2Fnamespaces%2Finkscape%22%20sodipodi%3Adocname%3D%22music.svg%22%20inkscape%3Aversion%3D%220.48.4%20r9939%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Axlink%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2Fxlink%22%20%20width%3D%22800px%22%20height%3D%22800px%22%20viewBox%3D%220%200%201200%201200%22%20enable-background%3D%22new%200%200%201200%201200%22%20xml%3Aspace%3D%22preserve%22%3E%3Cpath%20id%3D%22path14742%22%20fill%3D%22%23fff%22%20inkscape%3Aconnector-curvature%3D%220%22%20d%3D%22M364.798%2C80.329l-30.419%2C790.778c-40.935-21.007-92.292-30.096-146.179-22.449C72.007%2C865.114-11.66%2C952.766%2C1.33%2C1044.407c12.992%2C91.647%2C117.714%2C152.585%2C233.902%2C136.124c103.119-14.613%2C180.524-85.303%2C187.557-165.075l0.022%2C0.045c0.016-0.181%2C0.026-0.452%2C0.042-0.656c0.173-2.026%2C0.271-4.08%2C0.346-6.119c4.327-82.368%2C30.815-708.026%2C30.815-708.026l652.416-67.219l-29.467%2C563.479c-41.867-23.303-95.68-33.684-152.264-25.665c-116.192%2C16.473-199.854%2C104.105-186.863%2C195.759c12.986%2C91.639%2C117.709%2C152.587%2C233.901%2C136.107c105.313-14.906%2C183.777-88.319%2C187.895-170.171l0.05-0.05C1161.89%2C896.157%2C1198.7%2C46.799%2C1200%2C16.784L364.798%2C80.329z%22%2F%3E%3C%2Fsvg%3E",
+            "countries": [
+                {
+                    "code": "TF",
+                    "rank": 8
+                }
+            ]
+        },
+        {
+            "type": "solo_showcase_product",
+            "image": "https://cdn.fortnite-api.com/tracks/e8757c6d1872b6d2.jpg",
+            "background_image": null,
+            "name": "Cradles",
+            "subtitle": "Sub Urban",
+            "icon": "data:image/svg+xml,%3C%3Fxml%20version%3D%221.0%22%20encoding%3D%22utf-8%22%3F%3E%3C!DOCTYPE%20svg%20PUBLIC%20%22-%2F%2FW3C%2F%2FDTD%20SVG%201.1%2F%2FEN%22%20%22http%3A%2F%2Fwww.w3.org%2FGraphics%2FSVG%2F1.1%2FDTD%2Fsvg11.dtd%22%3E%3C!--%20License%3A%20MIT.%20Made%20by%20elusiveicons%3A%20https%3A%2F%2Felusiveicons.com%20--%3E%3Csvg%20version%3D%221.1%22%20id%3D%22svg2%22%20xmlns%3Adc%3D%22http%3A%2F%2Fpurl.org%2Fdc%2Felements%2F1.1%2F%22%20xmlns%3Acc%3D%22http%3A%2F%2Fcreativecommons.org%2Fns%23%22%20xmlns%3Ardf%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2F02%2F22-rdf-syntax-ns%23%22%20xmlns%3Asvg%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Asodipodi%3D%22http%3A%2F%2Fsodipodi.sourceforge.net%2FDTD%2Fsodipodi-0.dtd%22%20xmlns%3Ainkscape%3D%22http%3A%2F%2Fwww.inkscape.org%2Fnamespaces%2Finkscape%22%20sodipodi%3Adocname%3D%22music.svg%22%20inkscape%3Aversion%3D%220.48.4%20r9939%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Axlink%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2Fxlink%22%20%20width%3D%22800px%22%20height%3D%22800px%22%20viewBox%3D%220%200%201200%201200%22%20enable-background%3D%22new%200%200%201200%201200%22%20xml%3Aspace%3D%22preserve%22%3E%3Cpath%20id%3D%22path14742%22%20fill%3D%22%23fff%22%20inkscape%3Aconnector-curvature%3D%220%22%20d%3D%22M364.798%2C80.329l-30.419%2C790.778c-40.935-21.007-92.292-30.096-146.179-22.449C72.007%2C865.114-11.66%2C952.766%2C1.33%2C1044.407c12.992%2C91.647%2C117.714%2C152.585%2C233.902%2C136.124c103.119-14.613%2C180.524-85.303%2C187.557-165.075l0.022%2C0.045c0.016-0.181%2C0.026-0.452%2C0.042-0.656c0.173-2.026%2C0.271-4.08%2C0.346-6.119c4.327-82.368%2C30.815-708.026%2C30.815-708.026l652.416-67.219l-29.467%2C563.479c-41.867-23.303-95.68-33.684-152.264-25.665c-116.192%2C16.473-199.854%2C104.105-186.863%2C195.759c12.986%2C91.639%2C117.709%2C152.587%2C233.901%2C136.107c105.313-14.906%2C183.777-88.319%2C187.895-170.171l0.05-0.05C1161.89%2C896.157%2C1198.7%2C46.799%2C1200%2C16.784L364.798%2C80.329z%22%2F%3E%3C%2Fsvg%3E",
+            "countries": [
+                {
+                    "code": "GG",
+                    "rank": 5
+                },
+                {
+                    "code": "IM",
+                    "rank": 10
+                }
+            ]
+        },
+        {
+            "type": "solo_showcase_product",
+            "image": "https://cdn.fortnite-api.com/tracks/140c7a74f8a8ea0d.jpg",
+            "background_image": null,
+            "name": "Smells Like Teen Spirit",
+            "subtitle": "Nirvana",
+            "icon": "data:image/svg+xml,%3C%3Fxml%20version%3D%221.0%22%20encoding%3D%22utf-8%22%3F%3E%3C!DOCTYPE%20svg%20PUBLIC%20%22-%2F%2FW3C%2F%2FDTD%20SVG%201.1%2F%2FEN%22%20%22http%3A%2F%2Fwww.w3.org%2FGraphics%2FSVG%2F1.1%2FDTD%2Fsvg11.dtd%22%3E%3C!--%20License%3A%20MIT.%20Made%20by%20elusiveicons%3A%20https%3A%2F%2Felusiveicons.com%20--%3E%3Csvg%20version%3D%221.1%22%20id%3D%22svg2%22%20xmlns%3Adc%3D%22http%3A%2F%2Fpurl.org%2Fdc%2Felements%2F1.1%2F%22%20xmlns%3Acc%3D%22http%3A%2F%2Fcreativecommons.org%2Fns%23%22%20xmlns%3Ardf%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2F02%2F22-rdf-syntax-ns%23%22%20xmlns%3Asvg%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Asodipodi%3D%22http%3A%2F%2Fsodipodi.sourceforge.net%2FDTD%2Fsodipodi-0.dtd%22%20xmlns%3Ainkscape%3D%22http%3A%2F%2Fwww.inkscape.org%2Fnamespaces%2Finkscape%22%20sodipodi%3Adocname%3D%22music.svg%22%20inkscape%3Aversion%3D%220.48.4%20r9939%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Axlink%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2Fxlink%22%20%20width%3D%22800px%22%20height%3D%22800px%22%20viewBox%3D%220%200%201200%201200%22%20enable-background%3D%22new%200%200%201200%201200%22%20xml%3Aspace%3D%22preserve%22%3E%3Cpath%20id%3D%22path14742%22%20fill%3D%22%23fff%22%20inkscape%3Aconnector-curvature%3D%220%22%20d%3D%22M364.798%2C80.329l-30.419%2C790.778c-40.935-21.007-92.292-30.096-146.179-22.449C72.007%2C865.114-11.66%2C952.766%2C1.33%2C1044.407c12.992%2C91.647%2C117.714%2C152.585%2C233.902%2C136.124c103.119-14.613%2C180.524-85.303%2C187.557-165.075l0.022%2C0.045c0.016-0.181%2C0.026-0.452%2C0.042-0.656c0.173-2.026%2C0.271-4.08%2C0.346-6.119c4.327-82.368%2C30.815-708.026%2C30.815-708.026l652.416-67.219l-29.467%2C563.479c-41.867-23.303-95.68-33.684-152.264-25.665c-116.192%2C16.473-199.854%2C104.105-186.863%2C195.759c12.986%2C91.639%2C117.709%2C152.587%2C233.901%2C136.107c105.313-14.906%2C183.777-88.319%2C187.895-170.171l0.05-0.05C1161.89%2C896.157%2C1198.7%2C46.799%2C1200%2C16.784L364.798%2C80.329z%22%2F%3E%3C%2Fsvg%3E",
+            "countries": [
+                {
+                    "code": "FO",
+                    "rank": 4
+                },
+                {
+                    "code": "GG",
+                    "rank": 7
+                }
+            ]
+        },
+        {
+            "type": "solo_showcase_product",
+            "image": "https://cdn.fortnite-api.com/tracks/a6ec613ec235c596.jpg",
+            "background_image": null,
+            "name": "Nightmare",
+            "subtitle": "Avenged Sevenfold",
+            "icon": "data:image/svg+xml,%3C%3Fxml%20version%3D%221.0%22%20encoding%3D%22utf-8%22%3F%3E%3C!DOCTYPE%20svg%20PUBLIC%20%22-%2F%2FW3C%2F%2FDTD%20SVG%201.1%2F%2FEN%22%20%22http%3A%2F%2Fwww.w3.org%2FGraphics%2FSVG%2F1.1%2FDTD%2Fsvg11.dtd%22%3E%3C!--%20License%3A%20MIT.%20Made%20by%20elusiveicons%3A%20https%3A%2F%2Felusiveicons.com%20--%3E%3Csvg%20version%3D%221.1%22%20id%3D%22svg2%22%20xmlns%3Adc%3D%22http%3A%2F%2Fpurl.org%2Fdc%2Felements%2F1.1%2F%22%20xmlns%3Acc%3D%22http%3A%2F%2Fcreativecommons.org%2Fns%23%22%20xmlns%3Ardf%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2F02%2F22-rdf-syntax-ns%23%22%20xmlns%3Asvg%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Asodipodi%3D%22http%3A%2F%2Fsodipodi.sourceforge.net%2FDTD%2Fsodipodi-0.dtd%22%20xmlns%3Ainkscape%3D%22http%3A%2F%2Fwww.inkscape.org%2Fnamespaces%2Finkscape%22%20sodipodi%3Adocname%3D%22music.svg%22%20inkscape%3Aversion%3D%220.48.4%20r9939%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Axlink%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2Fxlink%22%20%20width%3D%22800px%22%20height%3D%22800px%22%20viewBox%3D%220%200%201200%201200%22%20enable-background%3D%22new%200%200%201200%201200%22%20xml%3Aspace%3D%22preserve%22%3E%3Cpath%20id%3D%22path14742%22%20fill%3D%22%23fff%22%20inkscape%3Aconnector-curvature%3D%220%22%20d%3D%22M364.798%2C80.329l-30.419%2C790.778c-40.935-21.007-92.292-30.096-146.179-22.449C72.007%2C865.114-11.66%2C952.766%2C1.33%2C1044.407c12.992%2C91.647%2C117.714%2C152.585%2C233.902%2C136.124c103.119-14.613%2C180.524-85.303%2C187.557-165.075l0.022%2C0.045c0.016-0.181%2C0.026-0.452%2C0.042-0.656c0.173-2.026%2C0.271-4.08%2C0.346-6.119c4.327-82.368%2C30.815-708.026%2C30.815-708.026l652.416-67.219l-29.467%2C563.479c-41.867-23.303-95.68-33.684-152.264-25.665c-116.192%2C16.473-199.854%2C104.105-186.863%2C195.759c12.986%2C91.639%2C117.709%2C152.587%2C233.901%2C136.107c105.313-14.906%2C183.777-88.319%2C187.895-170.171l0.05-0.05C1161.89%2C896.157%2C1198.7%2C46.799%2C1200%2C16.784L364.798%2C80.329z%22%2F%3E%3C%2Fsvg%3E",
+            "countries": [
+                {
+                    "code": "FO",
+                    "rank": 3
+                }
+            ]
+        },
+        {
+            "type": "solo_showcase_product",
+            "image": "https://cdn.fortnite-api.com/tracks/47768b546bc25500.jpg",
+            "background_image": null,
+            "name": "All Eyez On Me",
+            "subtitle": "2Pac ft. Big Syke",
+            "icon": "data:image/svg+xml,%3C%3Fxml%20version%3D%221.0%22%20encoding%3D%22utf-8%22%3F%3E%3C!DOCTYPE%20svg%20PUBLIC%20%22-%2F%2FW3C%2F%2FDTD%20SVG%201.1%2F%2FEN%22%20%22http%3A%2F%2Fwww.w3.org%2FGraphics%2FSVG%2F1.1%2FDTD%2Fsvg11.dtd%22%3E%3C!--%20License%3A%20MIT.%20Made%20by%20elusiveicons%3A%20https%3A%2F%2Felusiveicons.com%20--%3E%3Csvg%20version%3D%221.1%22%20id%3D%22svg2%22%20xmlns%3Adc%3D%22http%3A%2F%2Fpurl.org%2Fdc%2Felements%2F1.1%2F%22%20xmlns%3Acc%3D%22http%3A%2F%2Fcreativecommons.org%2Fns%23%22%20xmlns%3Ardf%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2F02%2F22-rdf-syntax-ns%23%22%20xmlns%3Asvg%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Asodipodi%3D%22http%3A%2F%2Fsodipodi.sourceforge.net%2FDTD%2Fsodipodi-0.dtd%22%20xmlns%3Ainkscape%3D%22http%3A%2F%2Fwww.inkscape.org%2Fnamespaces%2Finkscape%22%20sodipodi%3Adocname%3D%22music.svg%22%20inkscape%3Aversion%3D%220.48.4%20r9939%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Axlink%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2Fxlink%22%20%20width%3D%22800px%22%20height%3D%22800px%22%20viewBox%3D%220%200%201200%201200%22%20enable-background%3D%22new%200%200%201200%201200%22%20xml%3Aspace%3D%22preserve%22%3E%3Cpath%20id%3D%22path14742%22%20fill%3D%22%23fff%22%20inkscape%3Aconnector-curvature%3D%220%22%20d%3D%22M364.798%2C80.329l-30.419%2C790.778c-40.935-21.007-92.292-30.096-146.179-22.449C72.007%2C865.114-11.66%2C952.766%2C1.33%2C1044.407c12.992%2C91.647%2C117.714%2C152.585%2C233.902%2C136.124c103.119-14.613%2C180.524-85.303%2C187.557-165.075l0.022%2C0.045c0.016-0.181%2C0.026-0.452%2C0.042-0.656c0.173-2.026%2C0.271-4.08%2C0.346-6.119c4.327-82.368%2C30.815-708.026%2C30.815-708.026l652.416-67.219l-29.467%2C563.479c-41.867-23.303-95.68-33.684-152.264-25.665c-116.192%2C16.473-199.854%2C104.105-186.863%2C195.759c12.986%2C91.639%2C117.709%2C152.587%2C233.901%2C136.107c105.313-14.906%2C183.777-88.319%2C187.895-170.171l0.05-0.05C1161.89%2C896.157%2C1198.7%2C46.799%2C1200%2C16.784L364.798%2C80.329z%22%2F%3E%3C%2Fsvg%3E",
+            "countries": [
+                {
+                    "code": "AD",
+                    "rank": 5
+                }
+            ]
+        },
+        {
+            "type": "multi_item_showcase_product",
+            "image": "https://fortnite-api.com/images/cosmetics/br/newdisplayassets/d561e5f2b0adcf56/renderimage_0.png",
+            "background_image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+            "bundle_colour_1": "#2b2f34",
+            "bundle_colour_2": "#3c4148",
+            "bundle_images": [
+                "https://fortnite-api.com/images/cosmetics/instruments/sparks_rookgeckorye_guitar/large.png"
+            ],
+            "bundle_name": "Lil Uzi Vert Bundle",
+            "name": "Uzi's Tour Guitar",
+            "subtitle": "Guitar",
+            "remaining": 0,
+            "icon": "data:image/svg+xml,%3C%3Fxml%20version%3D%221.0%22%20encoding%3D%22utf-8%22%3F%3E%3C!--%20License%3A%20MIT.%20Made%20by%20Diemen%20Design%3A%20https%3A%2F%2Fgithub.com%2FDiemenDesign%2FLibreICONS%20--%3E%3Csvg%20fill%3D%22%23000000%22%20width%3D%22800px%22%20height%3D%22800px%22%20viewBox%3D%220%200%2014%2014%22%20role%3D%22img%22%20focusable%3D%22false%22%20aria-hidden%3D%22true%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cpath%20fill%3D%22%23fff%22%20d%3D%22M%2012.941406%2C5.32656%2011.755469%2C1.76875%20C%2011.603125%2C1.30937%2011.174219%2C1%2010.689063%2C1%20L%207.375%2C1%20l%200%2C4.5%205.594531%2C0%20c%20-0.0094%2C-0.0586%20-0.0094%2C-0.11719%20-0.02812%2C-0.17344%20z%20M%206.625%2C1%203.3109375%2C1%20C%202.8257812%2C1%202.396875%2C1.30937%202.2445312%2C1.76875%20L%201.0585937%2C5.32656%20C%201.0398437%2C5.38286%201.0398437%2C5.44141%201.0304687%2C5.5%20L%206.625%2C5.5%206.625%2C1%20Z%20M%201%2C6.25%201%2C11.875%20C%201%2C12.49609%201.5039062%2C13%202.125%2C13%20l%209.75%2C0%20C%2012.496094%2C13%2013%2C12.49609%2013%2C11.875%20l%200%2C-5.625%20-12%2C0%20z%22%2F%3E%3C%2Fsvg%3E",
+            "countries": [
+                {
+                    "code": "OM",
+                    "rank": 2
+                }
+            ]
+        },
+        {
+            "type": "solo_showcase_product",
+            "image": "https://cdn.fortnite-api.com/tracks/3e0d7465fdb7170b.jpg",
+            "background_image": null,
+            "name": "Espresso",
+            "subtitle": "Sabrina Carpenter",
+            "icon": "data:image/svg+xml,%3C%3Fxml%20version%3D%221.0%22%20encoding%3D%22utf-8%22%3F%3E%3C!DOCTYPE%20svg%20PUBLIC%20%22-%2F%2FW3C%2F%2FDTD%20SVG%201.1%2F%2FEN%22%20%22http%3A%2F%2Fwww.w3.org%2FGraphics%2FSVG%2F1.1%2FDTD%2Fsvg11.dtd%22%3E%3C!--%20License%3A%20MIT.%20Made%20by%20elusiveicons%3A%20https%3A%2F%2Felusiveicons.com%20--%3E%3Csvg%20version%3D%221.1%22%20id%3D%22svg2%22%20xmlns%3Adc%3D%22http%3A%2F%2Fpurl.org%2Fdc%2Felements%2F1.1%2F%22%20xmlns%3Acc%3D%22http%3A%2F%2Fcreativecommons.org%2Fns%23%22%20xmlns%3Ardf%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2F02%2F22-rdf-syntax-ns%23%22%20xmlns%3Asvg%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Asodipodi%3D%22http%3A%2F%2Fsodipodi.sourceforge.net%2FDTD%2Fsodipodi-0.dtd%22%20xmlns%3Ainkscape%3D%22http%3A%2F%2Fwww.inkscape.org%2Fnamespaces%2Finkscape%22%20sodipodi%3Adocname%3D%22music.svg%22%20inkscape%3Aversion%3D%220.48.4%20r9939%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Axlink%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2Fxlink%22%20%20width%3D%22800px%22%20height%3D%22800px%22%20viewBox%3D%220%200%201200%201200%22%20enable-background%3D%22new%200%200%201200%201200%22%20xml%3Aspace%3D%22preserve%22%3E%3Cpath%20id%3D%22path14742%22%20fill%3D%22%23fff%22%20inkscape%3Aconnector-curvature%3D%220%22%20d%3D%22M364.798%2C80.329l-30.419%2C790.778c-40.935-21.007-92.292-30.096-146.179-22.449C72.007%2C865.114-11.66%2C952.766%2C1.33%2C1044.407c12.992%2C91.647%2C117.714%2C152.585%2C233.902%2C136.124c103.119-14.613%2C180.524-85.303%2C187.557-165.075l0.022%2C0.045c0.016-0.181%2C0.026-0.452%2C0.042-0.656c0.173-2.026%2C0.271-4.08%2C0.346-6.119c4.327-82.368%2C30.815-708.026%2C30.815-708.026l652.416-67.219l-29.467%2C563.479c-41.867-23.303-95.68-33.684-152.264-25.665c-116.192%2C16.473-199.854%2C104.105-186.863%2C195.759c12.986%2C91.639%2C117.709%2C152.587%2C233.901%2C136.107c105.313-14.906%2C183.777-88.319%2C187.895-170.171l0.05-0.05C1161.89%2C896.157%2C1198.7%2C46.799%2C1200%2C16.784L364.798%2C80.329z%22%2F%3E%3C%2Fsvg%3E",
+            "countries": [
+                {
+                    "code": "SB",
+                    "rank": 8
+                }
+            ]
+        },
+        {
+            "type": "solo_showcase_product",
+            "image": "https://cdn.fortnite-api.com/tracks/0b68c47c88f02a8d.jpg",
+            "background_image": null,
+            "name": "mirai",
+            "subtitle": "Kizuna AI",
+            "icon": "data:image/svg+xml,%3C%3Fxml%20version%3D%221.0%22%20encoding%3D%22utf-8%22%3F%3E%3C!DOCTYPE%20svg%20PUBLIC%20%22-%2F%2FW3C%2F%2FDTD%20SVG%201.1%2F%2FEN%22%20%22http%3A%2F%2Fwww.w3.org%2FGraphics%2FSVG%2F1.1%2FDTD%2Fsvg11.dtd%22%3E%3C!--%20License%3A%20MIT.%20Made%20by%20elusiveicons%3A%20https%3A%2F%2Felusiveicons.com%20--%3E%3Csvg%20version%3D%221.1%22%20id%3D%22svg2%22%20xmlns%3Adc%3D%22http%3A%2F%2Fpurl.org%2Fdc%2Felements%2F1.1%2F%22%20xmlns%3Acc%3D%22http%3A%2F%2Fcreativecommons.org%2Fns%23%22%20xmlns%3Ardf%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2F02%2F22-rdf-syntax-ns%23%22%20xmlns%3Asvg%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Asodipodi%3D%22http%3A%2F%2Fsodipodi.sourceforge.net%2FDTD%2Fsodipodi-0.dtd%22%20xmlns%3Ainkscape%3D%22http%3A%2F%2Fwww.inkscape.org%2Fnamespaces%2Finkscape%22%20sodipodi%3Adocname%3D%22music.svg%22%20inkscape%3Aversion%3D%220.48.4%20r9939%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Axlink%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2Fxlink%22%20%20width%3D%22800px%22%20height%3D%22800px%22%20viewBox%3D%220%200%201200%201200%22%20enable-background%3D%22new%200%200%201200%201200%22%20xml%3Aspace%3D%22preserve%22%3E%3Cpath%20id%3D%22path14742%22%20fill%3D%22%23fff%22%20inkscape%3Aconnector-curvature%3D%220%22%20d%3D%22M364.798%2C80.329l-30.419%2C790.778c-40.935-21.007-92.292-30.096-146.179-22.449C72.007%2C865.114-11.66%2C952.766%2C1.33%2C1044.407c12.992%2C91.647%2C117.714%2C152.585%2C233.902%2C136.124c103.119-14.613%2C180.524-85.303%2C187.557-165.075l0.022%2C0.045c0.016-0.181%2C0.026-0.452%2C0.042-0.656c0.173-2.026%2C0.271-4.08%2C0.346-6.119c4.327-82.368%2C30.815-708.026%2C30.815-708.026l652.416-67.219l-29.467%2C563.479c-41.867-23.303-95.68-33.684-152.264-25.665c-116.192%2C16.473-199.854%2C104.105-186.863%2C195.759c12.986%2C91.639%2C117.709%2C152.587%2C233.901%2C136.107c105.313-14.906%2C183.777-88.319%2C187.895-170.171l0.05-0.05C1161.89%2C896.157%2C1198.7%2C46.799%2C1200%2C16.784L364.798%2C80.329z%22%2F%3E%3C%2Fsvg%3E",
+            "countries": [
+                {
+                    "code": "FM",
+                    "rank": 5
+                }
+            ]
+        },
+        {
+            "type": "solo_showcase_product",
+            "image": "https://cdn.fortnite-api.com/tracks/32c90afd6a72defd.jpg",
+            "background_image": null,
+            "name": "The Power Of Love",
+            "subtitle": "Huey Lewis & The News",
+            "icon": "data:image/svg+xml,%3C%3Fxml%20version%3D%221.0%22%20encoding%3D%22utf-8%22%3F%3E%3C!DOCTYPE%20svg%20PUBLIC%20%22-%2F%2FW3C%2F%2FDTD%20SVG%201.1%2F%2FEN%22%20%22http%3A%2F%2Fwww.w3.org%2FGraphics%2FSVG%2F1.1%2FDTD%2Fsvg11.dtd%22%3E%3C!--%20License%3A%20MIT.%20Made%20by%20elusiveicons%3A%20https%3A%2F%2Felusiveicons.com%20--%3E%3Csvg%20version%3D%221.1%22%20id%3D%22svg2%22%20xmlns%3Adc%3D%22http%3A%2F%2Fpurl.org%2Fdc%2Felements%2F1.1%2F%22%20xmlns%3Acc%3D%22http%3A%2F%2Fcreativecommons.org%2Fns%23%22%20xmlns%3Ardf%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2F02%2F22-rdf-syntax-ns%23%22%20xmlns%3Asvg%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Asodipodi%3D%22http%3A%2F%2Fsodipodi.sourceforge.net%2FDTD%2Fsodipodi-0.dtd%22%20xmlns%3Ainkscape%3D%22http%3A%2F%2Fwww.inkscape.org%2Fnamespaces%2Finkscape%22%20sodipodi%3Adocname%3D%22music.svg%22%20inkscape%3Aversion%3D%220.48.4%20r9939%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Axlink%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2Fxlink%22%20%20width%3D%22800px%22%20height%3D%22800px%22%20viewBox%3D%220%200%201200%201200%22%20enable-background%3D%22new%200%200%201200%201200%22%20xml%3Aspace%3D%22preserve%22%3E%3Cpath%20id%3D%22path14742%22%20fill%3D%22%23fff%22%20inkscape%3Aconnector-curvature%3D%220%22%20d%3D%22M364.798%2C80.329l-30.419%2C790.778c-40.935-21.007-92.292-30.096-146.179-22.449C72.007%2C865.114-11.66%2C952.766%2C1.33%2C1044.407c12.992%2C91.647%2C117.714%2C152.585%2C233.902%2C136.124c103.119-14.613%2C180.524-85.303%2C187.557-165.075l0.022%2C0.045c0.016-0.181%2C0.026-0.452%2C0.042-0.656c0.173-2.026%2C0.271-4.08%2C0.346-6.119c4.327-82.368%2C30.815-708.026%2C30.815-708.026l652.416-67.219l-29.467%2C563.479c-41.867-23.303-95.68-33.684-152.264-25.665c-116.192%2C16.473-199.854%2C104.105-186.863%2C195.759c12.986%2C91.639%2C117.709%2C152.587%2C233.901%2C136.107c105.313-14.906%2C183.777-88.319%2C187.895-170.171l0.05-0.05C1161.89%2C896.157%2C1198.7%2C46.799%2C1200%2C16.784L364.798%2C80.329z%22%2F%3E%3C%2Fsvg%3E",
+            "countries": [
+                {
+                    "code": "FM",
+                    "rank": 7
+                }
+            ]
+        },
+        {
+            "type": "solo_showcase_product",
+            "image": "https://cdn.fortnite-api.com/tracks/22078f6b27e59bbf.jpg",
+            "background_image": null,
+            "name": "Dirty Little Secret",
+            "subtitle": "The All-American Rejects",
+            "icon": "data:image/svg+xml,%3C%3Fxml%20version%3D%221.0%22%20encoding%3D%22utf-8%22%3F%3E%3C!DOCTYPE%20svg%20PUBLIC%20%22-%2F%2FW3C%2F%2FDTD%20SVG%201.1%2F%2FEN%22%20%22http%3A%2F%2Fwww.w3.org%2FGraphics%2FSVG%2F1.1%2FDTD%2Fsvg11.dtd%22%3E%3C!--%20License%3A%20MIT.%20Made%20by%20elusiveicons%3A%20https%3A%2F%2Felusiveicons.com%20--%3E%3Csvg%20version%3D%221.1%22%20id%3D%22svg2%22%20xmlns%3Adc%3D%22http%3A%2F%2Fpurl.org%2Fdc%2Felements%2F1.1%2F%22%20xmlns%3Acc%3D%22http%3A%2F%2Fcreativecommons.org%2Fns%23%22%20xmlns%3Ardf%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2F02%2F22-rdf-syntax-ns%23%22%20xmlns%3Asvg%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Asodipodi%3D%22http%3A%2F%2Fsodipodi.sourceforge.net%2FDTD%2Fsodipodi-0.dtd%22%20xmlns%3Ainkscape%3D%22http%3A%2F%2Fwww.inkscape.org%2Fnamespaces%2Finkscape%22%20sodipodi%3Adocname%3D%22music.svg%22%20inkscape%3Aversion%3D%220.48.4%20r9939%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Axlink%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2Fxlink%22%20%20width%3D%22800px%22%20height%3D%22800px%22%20viewBox%3D%220%200%201200%201200%22%20enable-background%3D%22new%200%200%201200%201200%22%20xml%3Aspace%3D%22preserve%22%3E%3Cpath%20id%3D%22path14742%22%20fill%3D%22%23fff%22%20inkscape%3Aconnector-curvature%3D%220%22%20d%3D%22M364.798%2C80.329l-30.419%2C790.778c-40.935-21.007-92.292-30.096-146.179-22.449C72.007%2C865.114-11.66%2C952.766%2C1.33%2C1044.407c12.992%2C91.647%2C117.714%2C152.585%2C233.902%2C136.124c103.119-14.613%2C180.524-85.303%2C187.557-165.075l0.022%2C0.045c0.016-0.181%2C0.026-0.452%2C0.042-0.656c0.173-2.026%2C0.271-4.08%2C0.346-6.119c4.327-82.368%2C30.815-708.026%2C30.815-708.026l652.416-67.219l-29.467%2C563.479c-41.867-23.303-95.68-33.684-152.264-25.665c-116.192%2C16.473-199.854%2C104.105-186.863%2C195.759c12.986%2C91.639%2C117.709%2C152.587%2C233.901%2C136.107c105.313-14.906%2C183.777-88.319%2C187.895-170.171l0.05-0.05C1161.89%2C896.157%2C1198.7%2C46.799%2C1200%2C16.784L364.798%2C80.329z%22%2F%3E%3C%2Fsvg%3E",
+            "countries": [
+                {
+                    "code": "FM",
+                    "rank": 8
+                }
+            ]
+        },
+        {
+            "type": "solo_showcase_product",
+            "image": "https://cdn.fortnite-api.com/tracks/37efcd8ff0a4a3e2.jpg",
+            "background_image": null,
+            "name": "Lux \u00c6terna",
+            "subtitle": "Metallica",
+            "icon": "data:image/svg+xml,%3C%3Fxml%20version%3D%221.0%22%20encoding%3D%22utf-8%22%3F%3E%3C!DOCTYPE%20svg%20PUBLIC%20%22-%2F%2FW3C%2F%2FDTD%20SVG%201.1%2F%2FEN%22%20%22http%3A%2F%2Fwww.w3.org%2FGraphics%2FSVG%2F1.1%2FDTD%2Fsvg11.dtd%22%3E%3C!--%20License%3A%20MIT.%20Made%20by%20elusiveicons%3A%20https%3A%2F%2Felusiveicons.com%20--%3E%3Csvg%20version%3D%221.1%22%20id%3D%22svg2%22%20xmlns%3Adc%3D%22http%3A%2F%2Fpurl.org%2Fdc%2Felements%2F1.1%2F%22%20xmlns%3Acc%3D%22http%3A%2F%2Fcreativecommons.org%2Fns%23%22%20xmlns%3Ardf%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2F02%2F22-rdf-syntax-ns%23%22%20xmlns%3Asvg%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Asodipodi%3D%22http%3A%2F%2Fsodipodi.sourceforge.net%2FDTD%2Fsodipodi-0.dtd%22%20xmlns%3Ainkscape%3D%22http%3A%2F%2Fwww.inkscape.org%2Fnamespaces%2Finkscape%22%20sodipodi%3Adocname%3D%22music.svg%22%20inkscape%3Aversion%3D%220.48.4%20r9939%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Axlink%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2Fxlink%22%20%20width%3D%22800px%22%20height%3D%22800px%22%20viewBox%3D%220%200%201200%201200%22%20enable-background%3D%22new%200%200%201200%201200%22%20xml%3Aspace%3D%22preserve%22%3E%3Cpath%20id%3D%22path14742%22%20fill%3D%22%23fff%22%20inkscape%3Aconnector-curvature%3D%220%22%20d%3D%22M364.798%2C80.329l-30.419%2C790.778c-40.935-21.007-92.292-30.096-146.179-22.449C72.007%2C865.114-11.66%2C952.766%2C1.33%2C1044.407c12.992%2C91.647%2C117.714%2C152.585%2C233.902%2C136.124c103.119-14.613%2C180.524-85.303%2C187.557-165.075l0.022%2C0.045c0.016-0.181%2C0.026-0.452%2C0.042-0.656c0.173-2.026%2C0.271-4.08%2C0.346-6.119c4.327-82.368%2C30.815-708.026%2C30.815-708.026l652.416-67.219l-29.467%2C563.479c-41.867-23.303-95.68-33.684-152.264-25.665c-116.192%2C16.473-199.854%2C104.105-186.863%2C195.759c12.986%2C91.639%2C117.709%2C152.587%2C233.901%2C136.107c105.313-14.906%2C183.777-88.319%2C187.895-170.171l0.05-0.05C1161.89%2C896.157%2C1198.7%2C46.799%2C1200%2C16.784L364.798%2C80.329z%22%2F%3E%3C%2Fsvg%3E",
+            "countries": [
+                {
+                    "code": "FM",
+                    "rank": 10
+                }
+            ]
+        },
+        {
+            "type": "solo_showcase_product",
+            "image": "https://cdn.fortnite-api.com/tracks/1f97277b25c402e9.jpg",
+            "background_image": null,
+            "name": "Black Beatles",
+            "subtitle": "Rae Sremmurd ft. Gucci Mane",
+            "icon": "data:image/svg+xml,%3C%3Fxml%20version%3D%221.0%22%20encoding%3D%22utf-8%22%3F%3E%3C!DOCTYPE%20svg%20PUBLIC%20%22-%2F%2FW3C%2F%2FDTD%20SVG%201.1%2F%2FEN%22%20%22http%3A%2F%2Fwww.w3.org%2FGraphics%2FSVG%2F1.1%2FDTD%2Fsvg11.dtd%22%3E%3C!--%20License%3A%20MIT.%20Made%20by%20elusiveicons%3A%20https%3A%2F%2Felusiveicons.com%20--%3E%3Csvg%20version%3D%221.1%22%20id%3D%22svg2%22%20xmlns%3Adc%3D%22http%3A%2F%2Fpurl.org%2Fdc%2Felements%2F1.1%2F%22%20xmlns%3Acc%3D%22http%3A%2F%2Fcreativecommons.org%2Fns%23%22%20xmlns%3Ardf%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2F02%2F22-rdf-syntax-ns%23%22%20xmlns%3Asvg%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Asodipodi%3D%22http%3A%2F%2Fsodipodi.sourceforge.net%2FDTD%2Fsodipodi-0.dtd%22%20xmlns%3Ainkscape%3D%22http%3A%2F%2Fwww.inkscape.org%2Fnamespaces%2Finkscape%22%20sodipodi%3Adocname%3D%22music.svg%22%20inkscape%3Aversion%3D%220.48.4%20r9939%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Axlink%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2Fxlink%22%20%20width%3D%22800px%22%20height%3D%22800px%22%20viewBox%3D%220%200%201200%201200%22%20enable-background%3D%22new%200%200%201200%201200%22%20xml%3Aspace%3D%22preserve%22%3E%3Cpath%20id%3D%22path14742%22%20fill%3D%22%23fff%22%20inkscape%3Aconnector-curvature%3D%220%22%20d%3D%22M364.798%2C80.329l-30.419%2C790.778c-40.935-21.007-92.292-30.096-146.179-22.449C72.007%2C865.114-11.66%2C952.766%2C1.33%2C1044.407c12.992%2C91.647%2C117.714%2C152.585%2C233.902%2C136.124c103.119-14.613%2C180.524-85.303%2C187.557-165.075l0.022%2C0.045c0.016-0.181%2C0.026-0.452%2C0.042-0.656c0.173-2.026%2C0.271-4.08%2C0.346-6.119c4.327-82.368%2C30.815-708.026%2C30.815-708.026l652.416-67.219l-29.467%2C563.479c-41.867-23.303-95.68-33.684-152.264-25.665c-116.192%2C16.473-199.854%2C104.105-186.863%2C195.759c12.986%2C91.639%2C117.709%2C152.587%2C233.901%2C136.107c105.313-14.906%2C183.777-88.319%2C187.895-170.171l0.05-0.05C1161.89%2C896.157%2C1198.7%2C46.799%2C1200%2C16.784L364.798%2C80.329z%22%2F%3E%3C%2Fsvg%3E",
+            "countries": [
+                {
+                    "code": "TW",
+                    "rank": 9
+                }
+            ]
+        }
+    ]
+}

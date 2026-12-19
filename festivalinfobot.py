@@ -43,7 +43,7 @@ from bot.commands.setlists import SetlistHandler
 from bot.tools.subscriptionmanager import SubscriptionManager
 from bot.views.wishlistpersist import WishlistButton
 from bot.tracks import SearchCommandHandler, JamTrackHandler
-from bot.helpers import DailyCommandHandler, ShopCommandHandler, TracklistHandler
+from bot.helpers import RotationHandler, ShopCommandHandler, TracklistHandler
 from bot.commands.mix import MixHandler
 from bot.tools.oauthmanager import OAuthManager
 from bot.views.actionmenu import ActionSelect
@@ -268,7 +268,7 @@ class FestivalTracker(commands.AutoShardedBot):
         )
 
         self.search_handler = SearchCommandHandler(self)
-        self.daily_handler = DailyCommandHandler(self)
+        self.daily_handler = RotationHandler(self)
         self.shop_handler = ShopCommandHandler(self)
         self.tracklist_handler = TracklistHandler(self)
         self.path_handler = PathCommandHandler()
