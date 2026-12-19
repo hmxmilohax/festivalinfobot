@@ -141,7 +141,9 @@ PRO_KEYTAR_EMOJI = '<:prokeyar:1349038526968102993>'
 # [14] olivia rodrigo   (246, 192, 215)
 # [15] lil tecca        (45, 52, 80)
 # [15] addiSON rae      (251, 131, 202)
-SEASON_COLOUR = (45, 52, 80)
+# [16] teto             (i forgot to do it)
+# [16] post malone      (121, 75, 42)
+SEASON_COLOUR = (121, 75, 42)
 
 # DO NOT USE
 SEASON_COLOUR_COPY = tuple(c for c in SEASON_COLOUR)
@@ -154,15 +156,17 @@ ACCENT_COLOUR = (SEASON_COLOUR[0] << 16) + (SEASON_COLOUR[1] << 8) + SEASON_COLO
 
 VOTING_IS_ENABLED = True
 
-# lil tecca
+# kasane TETo
 HEADLINER_SONGS = [
+    'birdbrain'
+]
+
+# postmalone
+HEADLINER_COLLAB_SONGS = [
     'slyheron',
     'grimotter',
     'boldlynx'
 ]
-
-# no collab at the moment
-HEADLINER_COLLAB_SONGS = []
 
 SIMPLE_COMPARISONS = {
     'tt': 'Title',
