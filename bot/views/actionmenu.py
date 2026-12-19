@@ -151,7 +151,7 @@ class ActionSelect(discord.ui.DynamicItem[discord.ui.Select], template=r'actionm
                 if chosen_metadata == 'imacat':
                     track = json.load(open('bot/data/Archive/imacat.json', 'r'))
                 else:
-                    await interaction.response.send_message(content='Track not found.')
+                    await interaction.response.send_message(content='Track not found.', ephemeral=True)
                     return
             file = discord.File(io.StringIO(json.dumps(track, indent=4)), f'{track["track"]["sn"]}_metadata.json')
             await interaction.response.send_message(file=file, ephemeral=True)
