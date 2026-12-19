@@ -156,7 +156,9 @@ VOTING_IS_ENABLED = True
 
 # lil tecca
 HEADLINER_SONGS = [
-    'birdbrain'
+    'slyheron',
+    'grimotter',
+    'boldlynx'
 ]
 
 # no collab at the moment
