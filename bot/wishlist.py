@@ -1,3 +1,4 @@
+import asyncio
 import json
 import requests
 import logging
@@ -120,7 +121,11 @@ class WishlistManager():
         headers = {
             'Authorization': self.bot.oauth_manager.session_token
         }
-        response = requests.get(constants.FN_CATALOG, headers=headers)
+        try:
+            response = await asyncio.to_thread(requests.get, constants.FN_CATALOG, headers=headers, timeout=8)
+        except Exception as e:
+            raise Exception(f"Request frozen {e}")
+
         if response.status_code == 401 or response.status_code == 403:
             self.bot.oauth_manager._create_token()
             raise Exception('Please try again.')
@@ -128,7 +133,7 @@ class WishlistManager():
         data = response.json()
 
         fortnite_api_shop_data_url = 'https://fortnite-api.com/v2/shop' # TODO: language target
-        response = requests.get(fortnite_api_shop_data_url)
+        response = await asyncio.to_thread(requests.get, fortnite_api_shop_data_url, timeout=8)
         marlon_data = response.json()
 
         storefront = discord.utils.find(lambda storefront: storefront['name'] == 'BRWeeklyStorefront', data['storefronts'])
