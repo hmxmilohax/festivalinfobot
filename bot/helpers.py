@@ -208,28 +208,11 @@ class ButtonActionRow(discord.ui.ActionRow):
         self.add_item(self.next_button)
         self.add_item(self.last_button)
 
-class DailyCommandHandler:
+class RotationHandler:
     def __init__(self, bot) -> None:
         self.bot = bot
 
-    def create_daily_embeds(self, daily_tracks, chunk_size=8):
-        embeds = []
-        
-        for i in range(0, len(daily_tracks), chunk_size):
-            embed = discord.Embed(title="Weekly Rotation Tracks", colour=constants.ACCENT_COLOUR)
-            chunk = daily_tracks[i:i + chunk_size]
-            
-            for entry in chunk:
-                embed.add_field(
-                    name="",
-                    value=f"**\\• {entry['title']}** - *{entry['artist']}*\n{entry['difficulty']}",
-                    inline=False
-                )
-            embeds.append(embed)
-
-        return embeds
-
-    def fetch_daily_shortnames(self):
+    def fetch_rotation(self):
         try:
             logging.debug(f'[GET] {constants.FN_CALENDAR}')
             headers = {
@@ -285,34 +268,8 @@ class DailyCommandHandler:
         # tracks = constants.get_jam_tracks() # Fix circular import...
 
         await interaction.response.defer()
-        weekly_songs = self.fetch_daily_shortnames()
+        weekly_songs = self.fetch_rotation()
 
-        # if not tracks or not weekly_songs:
-        #     await interaction.response.send_message(embed=constants.common_error_embed('Could not get tracks.'), ephemeral=True)
-        #     return
-
-        # daily_tracks = []
-        
-        # weekly_songs.sort(key=lambda x: x['shortname'])
-
-        # for song in weekly_songs:
-        #     track = discord.utils.find(lambda t: t['track']['sn'] == song['shortname'], tracks)
-        #     if not track:
-        #         continue
-
-        #     title = track['track'].get('tt', 'Unknown Title')
-        #     artist = track['track'].get('an', 'Unknown Artist')
-
-        #     difficulty_str = constants.generate_difficulty_string(track['track'].get('in', {}))
-        #     daily_tracks.append({
-        #         'title': title,
-        #         'artist': artist,
-        #         'difficulty': difficulty_str
-        #     })
-
-        # await interaction.response.defer()
-
-        # embeds = self.create_daily_embeds(daily_tracks)
         view = WeeklySongsView(weekly_songs, interaction.user.id)
         view.message = await interaction.edit_original_response(view=view)
         

@@ -217,8 +217,8 @@ class SearchCommandHandler:
     def __init__(self, bot: commands.Bot) -> None:
         self.jam_track_handler = JamTrackHandler(bot)
         self.bot : commands.Bot = bot
-        self.embed_handler = embeds.SearchEmbedHandler()
-        self.daily_handler = helpers.DailyCommandHandler(bot)
+        self.embed_handler = embeds.SearchEmbedHandler()                    
+        self.daily_handler = helpers.RotationHandler(bot)
         self.shop_handler = helpers.ShopCommandHandler(bot)
 
     async def prompt_user_for_selection(self, interaction:discord.Interaction, matched_tracks):
@@ -280,7 +280,7 @@ class SearchCommandHandler:
             await interaction.edit_original_response(embed=constants.common_error_embed('Could not get Jam Tracks.'))
             return
 
-        weekly_tracks = self.daily_handler.fetch_daily_shortnames()
+        weekly_tracks = self.daily_handler.fetch_rotation()
         shop_tracks = self.shop_handler.fetch_shop_tracks()
 
         matched_tracks = self.jam_track_handler.fuzzy_search_tracks(tracks, query)

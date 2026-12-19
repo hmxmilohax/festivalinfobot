@@ -6,14 +6,14 @@ from discord.ext import commands
 
 from bot import constants, database
 from bot.embeds import SearchEmbedHandler
-from bot.helpers import DailyCommandHandler, ShopCommandHandler
+from bot.helpers import RotationHandler, ShopCommandHandler
 
 class RandomCog(commands.Cog):
     def __init__(self, bot: commands.Bot):
         self.bot = bot
         self.config = bot.config
 
-        self.daily_handler = DailyCommandHandler(bot)   
+        self.daily_handler = RotationHandler(bot)   
         self.shop_handler = ShopCommandHandler(bot)
         self.search_embed_handler = SearchEmbedHandler()
 
@@ -59,7 +59,7 @@ class RandomCog(commands.Cog):
             return
         
         shop_tracks = self.shop_handler.fetch_shop_tracks()
-        weekly_tracks = self.daily_handler.fetch_daily_shortnames()
+        weekly_tracks = self.daily_handler.fetch_rotation()
 
         if shop:
             def inshop(obj):
@@ -93,7 +93,7 @@ class RandomCog(commands.Cog):
             return
         
         shop_tracks = self.shop_handler.fetch_shop_tracks()
-        daily_tracks = self.daily_handler.fetch_daily_shortnames()
+        daily_tracks = self.daily_handler.fetch_rotation()
 
         if shop:
             def inshop(obj):

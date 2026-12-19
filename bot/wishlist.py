@@ -3,7 +3,7 @@ import requests
 import logging
 import discord
 from bot import constants, database
-from bot.helpers import DailyCommandHandler, ShopCommandHandler
+from bot.helpers import RotationHandler, ShopCommandHandler
 from bot.views.wishlistpersist import WishlistButton
 from bot.tracks import JamTrackHandler
 
@@ -17,7 +17,7 @@ class WishlistManager():
     def __init__(self, bot: discord.Client):
         self.bot = bot
         self.config: database.Config = self.bot.config
-        self.daily_handler = DailyCommandHandler(self.bot)
+        self.daily_handler = RotationHandler(self.bot)
         self.shop_handler = ShopCommandHandler(self.bot)
 
     async def do_the_entire_work_for_me_please(self, user_id: int) -> discord.DMChannel | None:
@@ -46,7 +46,7 @@ class WishlistManager():
         all_wishlists: list[database.WishlistEntry] = await self.config.wishlist('get_all')
         logging.info('Processing wishlists...')
         all_tracks = constants.get_jam_tracks(use_cache=True, max_cache_age=60)
-        rotation = self.daily_handler.fetch_daily_shortnames()
+        rotation = self.daily_handler.fetch_rotation()
 
         for entry in all_wishlists:
             rotation_entry = discord.utils.find(lambda x: x['metadata']['track']['sn'] == entry.shortname, rotation)
