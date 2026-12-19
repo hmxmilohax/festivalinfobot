@@ -46,6 +46,7 @@ class WeeklySongsDisplay(discord.ui.Container):
     def create_page(self):
         for item in self.track_page_items:
             self.remove_item(item)
+        self.track_page_items.clear()
 
         # for item in self.track_separators:
         #     self.remove_item(item)
@@ -58,7 +59,11 @@ class WeeklySongsDisplay(discord.ui.Container):
         current_tracks = self.tracks[start_idx:end_idx]
 
         if not current_tracks:
-            self.add_item(discord.ui.TextDisplay("No tracks available"))
+            empty_display = discord.ui.TextDisplay("No tracks available")
+            self.track_page_items.append(empty_display)
+            self.add_item(empty_display)
+            for item in self.credits:
+                self.add_item(item)
             return
         
         for track_data in current_tracks:
@@ -105,8 +110,8 @@ class WeeklySongsView(discord.ui.LayoutView):
         self.add_item(self.container)
 
         self.page = 0
-        self.per_page = 3
-        self.total_pages = math.ceil(len(tracks) / self.per_page)
+        self.per_page = self.container.per_page
+        self.total_pages = max(1, math.ceil(len(tracks) / self.per_page))
         self.user_id = user_id
         self.message: discord.Message
 
