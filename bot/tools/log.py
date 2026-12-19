@@ -103,7 +103,7 @@ def setup() -> logging.RootLogger:
     log_file = f"cache/logs/FESTIVALTRACKERLOGS_V3.log"
     # Every 40mb another file will be created (?)
                                                                             # we are NOT playing around anymore
-    file_handler = logging.handlers.RotatingFileHandler(log_file, backupCount=40, maxBytes=5 * 1024 * 1024, encoding='utf-8')
+    file_handler = logging.handlers.RotatingFileHandler(log_file, backupCount=100, maxBytes=5 * 1024 * 1024, encoding='utf-8')
     file_handler.setLevel(logging.DEBUG)
     file_handler.setFormatter(CustomFormatter(no_ansi=True))
 
