@@ -4,7 +4,7 @@ import requests
 import logging
 import discord
 from bot import constants, database
-from bot.helpers import RotationHandler, ShopCommandHandler
+from bot.rotation import RotationHandler, ShopCommandHandler
 from bot.views.wishlistpersist import WishlistButton
 from bot.tracks import JamTrackHandler
 

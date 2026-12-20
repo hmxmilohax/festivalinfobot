@@ -6,7 +6,7 @@ from discord.ext import commands
 
 from bot import constants, database
 from bot.embeds import SearchEmbedHandler
-from bot.helpers import RotationHandler, ShopCommandHandler
+from bot.rotation import RotationHandler, ShopCommandHandler
 
 class RandomCog(commands.Cog):
     def __init__(self, bot: commands.Bot):
