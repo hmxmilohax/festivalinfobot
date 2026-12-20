@@ -13,7 +13,8 @@ import requests
 from bot import database, embeds
 import bot.constants as constants
 from bot.constants import Button, ButtonedView
-from bot import helpers
+from bot.rotation import RotationHandler
+from bot.shop import ShopCommandHandler
 from bot.tools.voicemessages import PreviewAudioMgr
 from bot.views.wishlistpersist import WishlistButton
 from bot.views.previewpersist import PreviewButton
@@ -218,8 +219,8 @@ class SearchCommandHandler:
         self.jam_track_handler = JamTrackHandler(bot)
         self.bot : commands.Bot = bot
         self.embed_handler = embeds.SearchEmbedHandler()                    
-        self.daily_handler = helpers.RotationHandler(bot)
-        self.shop_handler = helpers.ShopCommandHandler(bot)
+        self.daily_handler = RotationHandler(bot)
+        self.shop_handler = ShopCommandHandler(bot)
 
     async def prompt_user_for_selection(self, interaction:discord.Interaction, matched_tracks):
         view: ResultsJamTracks
