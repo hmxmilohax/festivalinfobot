@@ -1,14 +1,11 @@
 import asyncio
 from datetime import datetime, timezone
 import functools
-import hashlib
 import json
 import logging
 import os
 import random
 import shutil
-import subprocess
-from typing import List, Union
 import concurrent
 import concurrent.futures
 import discord
