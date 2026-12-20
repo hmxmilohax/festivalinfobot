@@ -29,7 +29,7 @@ class RandomCog(commands.Cog):
     @track_group.command(name="shop", description="Get a random Jam Track from only the Jam Tracks currently in the Shop.")
     async def random_track_command(self, interaction: discord.Interaction):
         await self.handle_random_track_interaction(interaction=interaction, shop=True)
-    @track_group.command(name="weekly", description="Get a random Jam Track from only the Jam Tracks currently in the weekly rotation.")
+    @track_group.command(name="rotation", description="Get a random Jam Track from only the Jam Tracks currently in the free rotation.")
     async def random_track_command(self, interaction: discord.Interaction):
         await self.handle_random_track_interaction(interaction=interaction, daily=True)
 
@@ -45,7 +45,7 @@ class RandomCog(commands.Cog):
     async def random_setlist_command(self, interaction: discord.Interaction, limit:app_commands.Range[int, 1, 20] = 4):
         await self.handle_random_setlist_interaction(interaction=interaction, shop=True, limit=limit)
 
-    @setlist_group.command(name="weekly", description="Get a random setlist from only the Jam Tracks currently in the weekly rotation.")
+    @setlist_group.command(name="rotation", description="Get a random setlist from only the Jam Tracks currently in the free rotation.")
     @app_commands.describe(limit = 'How many Jam Tracks your setlist should have.')
     async def random_setlist_command(self, interaction: discord.Interaction, limit:app_commands.Range[int, 1, 20] = 4):
         await self.handle_random_setlist_interaction(interaction=interaction, daily=True, limit=limit)
