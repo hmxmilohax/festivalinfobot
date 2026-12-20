@@ -43,7 +43,7 @@ from bot.commands.setlists import SetlistHandler
 from bot.tools.subscriptionmanager import SubscriptionManager
 from bot.views.wishlistpersist import WishlistButton
 from bot.tracks import SearchCommandHandler, JamTrackHandler
-from bot.helpers import RotationHandler, ShopCommandHandler
+from bot.rotation import RotationHandler, ShopCommandHandler
 from bot.commands.tracklist import TracklistHandler
 from bot.commands.mix import MixHandler
 from bot.tools.oauthmanager import OAuthManager
