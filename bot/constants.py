@@ -768,27 +768,6 @@ def load_json_from_file(file_path):
     except Exception as e:
         logging.error(f"Error loading JSON from file {file_path}",exc_info=e)
         return None
-    
-def sort_track_list(tracks):
-    return sorted(tracks, key=lambda x: x['track']['tt'].lower())
-
-def create_track_embeds(track_list, title, chunk_size=10):
-    embeds = []
-
-    for i in range(0, len(track_list), chunk_size):
-        embed = discord.Embed(title=title, colour=ACCENT_COLOUR)
-        chunk = track_list[i:i + chunk_size]
-
-        for track in chunk:
-            embed.add_field(
-                name="",
-                value=f"**\\• {track['track']['tt']}** - *{track['track']['an']}*",
-                inline=False
-            )
-
-        embeds.append(embed)
-
-    return embeds
 
 def format_date(date_string, fmt: Literal['D', 'F', 'R', 'T', 'd', 'f', 't'] = 'D'):
     if date_string:

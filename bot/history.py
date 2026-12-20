@@ -15,6 +15,7 @@ import discord
 from discord.ext import commands
 import requests
 import time
+import re
 
 from bot import constants
 from bot import database
@@ -28,57 +29,51 @@ from bot.tracks import JamTrackHandler
 from bot.tracks import ActionView
 
 import bot.tools.compare_midi as midi_comparison
-
 import bot.tools.sparks_tracks as sparks_tracks
-# import cloudscraper # FUCK YOU CLOUDFLARE (jk i love you)
+
+# matches YYYY-MM-DDTHH.MM.SS or YYYY-MM-DDTHHMMSS
+TS_PATTERN = re.compile(
+    r"(?P<date>\d{4}-\d{2}-\d{2})T"
+    r"(?P<hour>\d{2})\.?(?P<minute>\d{2})\.?(?P<second>\d{2})"
+)
+
+def extract_timestamp(filename: str) -> str | None:
+    match = TS_PATTERN.search(filename)
+    if not match:
+        return None
+    d = match.groupdict()
+    return f"{d['date']}T{d['hour']}.{d['minute']}.{d['second']}"
+
+def archive_sort(filename: str):
+    ts = extract_timestamp(filename)
+    if ts is None:
+        # Push non-matching files to the end instead of crashing
+        return (datetime.max, filename)
+    dt = datetime.strptime(ts, "%Y-%m-%dT%H.%M.%S")
+    return (dt, filename)  # filename breaks ties deterministically
+
+def fetch_local_history(reversed_sort=False):
+    return sorted(
+        [f for f in os.listdir(constants.LOCAL_JSON_FOLDER) if f.startswith("spark-tracks") and f.endswith(".json")],
+        key=archive_sort,
+        reverse=reversed_sort
+    )
 
 def save_known_songs(songs):
-    # Fetch jam tracks using the API call
-    # logging.debug(f'[GET] {constants.FN_CONTENT}')
-    # response = requests.get(constants.FN_CONTENT)
-    # response.raise_for_status()
-
-    # data = response.json()
     data = constants.JAM_TRACK_CACHE
 
     timestamp = datetime.now(timezone.utc).strftime('%Y-%m-%dT%H.%M.%S')
-    unique_id = hashlib.md5(timestamp.encode()).hexdigest()[:6]
-
-    file_prefix = "spark-tracks"
-    file_name = f"{file_prefix}_{timestamp}Z_{unique_id}.json"
-    
+    file_name = f"spark-tracks_{timestamp}.json"
     folder_path = constants.LOCAL_JSON_FOLDER
+
     if not os.path.exists(folder_path):
         os.makedirs(folder_path)
-    
-    json_files = sorted(
-        [f for f in os.listdir(folder_path) if f.startswith("spark-tracks") and f.endswith(".json")],
-        key=lambda x: os.path.getmtime(os.path.join(folder_path, x)),
-        reverse=True
-    )
 
+    json_files = fetch_local_history(reversed_sort=True)
     recent_files_content = [constants.load_json_from_file(os.path.join(folder_path, f)) for f in json_files[:3]]
-
-    current_songs_data = [song['track']['sn'] for song in songs]
-    current_tracks_data = songs
-
-    current_songs_json = json.dumps(current_songs_data, sort_keys=True)
-
-    known_tracks_file_path = constants.SONGS_FILE
-    known_songs_file_path = constants.SHORTNAME_FILE
     
-    if not os.path.exists(known_tracks_file_path):
-        with open(known_tracks_file_path, 'w') as known_tracks_file:
-            json.dump([], known_tracks_file, indent=4)
-    if not os.path.exists(known_songs_file_path):
-        with open(known_songs_file_path, 'w') as known_songs_file:
-            json.dump([], known_songs_file, indent=4)
-
-    with open(known_tracks_file_path, 'w') as known_tracks_file:
-        json.dump(current_tracks_data, known_tracks_file, indent=4)
-
-    with open(known_songs_file_path, 'w') as known_songs_file:
-        json.dump(current_songs_data, known_songs_file, indent=4)
+    with open(constants.SONGS_FILE, 'w') as known_tracks_file:
+        json.dump(songs, known_tracks_file, indent=4)
 
     for content in recent_files_content:
         if json.dumps(content, sort_keys=True) == json.dumps(data, sort_keys=True):
@@ -89,8 +84,8 @@ def save_known_songs(songs):
         json.dump(data, file, indent=4)
     logging.info(f"New file saved as {file_name}")
 
-def load_known_songs(shortnames:bool = False):
-    path = constants.SONGS_FILE if not shortnames else constants.SHORTNAME_FILE
+def load_known_songs():
+    path = constants.SONGS_FILE
     if os.path.exists(path):
         with open(path, 'r', encoding="utf-8") as file:
             return json.loads(file.read())
@@ -105,10 +100,11 @@ class HistoryHandler():
         self.process_executor = concurrent.futures.ProcessPoolExecutor()
         pass
 
-    async def track_midi_changes(self, json_files, shortname, session_hash):
+    async def track_midi_changes(self, shortname, session_hash):
         midi_file_changes = []
         seen_midi_files = {}
-        json_files = [f for f in json_files if f.endswith('.json')]
+        
+        json_files = fetch_local_history()
         logging.debug(f"Total JSON files to process: {len(json_files)}")
 
         try:
@@ -137,9 +133,10 @@ class HistoryHandler():
         
         return midi_file_changes
     
-    def track_meta_changes(self, json_files, shortname, session_hash):
+    def track_meta_changes(self, shortname, session_hash):
         changes = []
-        json_files = [f for f in json_files if f.endswith('.json')]
+
+        json_files = fetch_local_history()     
         logging.debug(f"Total JSON files to process: {len(json_files)}")
 
         try:
@@ -236,16 +233,6 @@ class HistoryHandler():
                         'm_name_new': "Unknown MIDI Name"
                     }, [])
 
-    def fetch_local_history(self):
-        json_files = []
-        try:
-            for file_name in os.listdir(constants.LOCAL_JSON_FOLDER):
-                if file_name.endswith('.json'):
-                    json_files.append(file_name)
-        except Exception as e:
-            logging.error(f"Error reading local JSON files", exc_info=e)
-        return sorted(json_files)
-
     async def handle_metahistory_interaction(self, interaction: discord.Interaction, song:str):
         user_id = interaction.user.id
         session_hash = constants.generate_session_hash(user_id, song)
@@ -270,12 +257,7 @@ class HistoryHandler():
         actual_title = track_data['track'].get('tt', 'Unknown Title')
         actual_artist = track_data['track'].get('an', 'Unknown Artist')
 
-        json_files = self.fetch_local_history()
-        if not json_files:
-            await interaction.edit_original_response(embed=constants.common_error_embed("No local history files found."))
-            return
-
-        job = functools.partial(self.track_meta_changes, json_files, shortname, session_hash)
+        job = functools.partial(self.track_meta_changes, shortname, session_hash)
         metadata_changes = await self.bot.loop.run_in_executor(None, job) # prevents it from shitting itself
         
         if len(metadata_changes.keys()) <= 1: # You won't be able to get here
@@ -400,12 +382,7 @@ class HistoryHandler():
         actual_title = track_data['track'].get('tt', 'Unknown Title')
         actual_artist = track_data['track'].get('an', 'Unknown Artist')
 
-        json_files = self.fetch_local_history()
-        if not json_files:
-            await interaction.edit_original_response(embed=constants.common_error_embed(f"No local history files found."))
-            return
-
-        midi_file_changes = await self.track_midi_changes(json_files, shortname, session_hash)
+        midi_file_changes = await self.track_midi_changes(shortname, session_hash)
         logging.info(f"Found {len(midi_file_changes)} MIDI file changes for {shortname}.")
 
         await interaction.edit_original_response(embed=constants.common_success_embed(f"Processing the diff for **{actual_title}** - *{actual_artist}*, please wait...\n-# This operation can take more than a minute."))
@@ -479,13 +456,16 @@ class LoopCheckHandler():
 
         session_hash = constants.generate_session_hash(self.bot.start_time, self.bot.start_time)
 
-        try:
-            await sparks_tracks.main()
-        except Exception as e:
-            logging.error("", exc_info=e)
+        if not getattr(self, "_sparks_task", None) or self._sparks_task.done():
+            async def _run_sparks():
+                try:
+                    await sparks_tracks.main()
+                except Exception as e:
+                    logging.error("", exc_info=e)
+
+            self._sparks_task = asyncio.create_task(_run_sparks())
 
         known_tracks = load_known_songs()
-        known_shortnames = load_known_songs(shortnames=True)
 
         save_known_songs(tracks)
 

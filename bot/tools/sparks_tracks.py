@@ -1,8 +1,9 @@
 # this still works so im not touching it
 # it still works dont touch it
 
+import asyncio
+import json
 import logging
-import requests
 import os
 from datetime import datetime
 import aiohttp
@@ -19,7 +20,7 @@ DOWNLOAD_DIR = "./json"
 
 GITHUB_TOKEN = constants.GITHUB_PAT
 
-async def get_commit_history():
+async def get_commit_history(session: aiohttp.ClientSession):
     headers = {}
     if GITHUB_TOKEN:
         headers["Authorization"] = f"token {GITHUB_TOKEN}"
@@ -28,59 +29,63 @@ async def get_commit_history():
     all_commits = []
     page = 1
 
-    session = aiohttp.ClientSession()
-
     while True:
         params["page"] = page
         url = f'{COMMITS_URL}?' + '&'.join([f'{k}={v}' for k, v in params.items()])
         logging.debug(f'[GET] {url}')
-        response = await session.get(url, headers=headers)
-        # print(response.headers)
-        response.raise_for_status()
-        commits = await response.json()
-        
+        async with session.get(url, headers=headers) as response:
+            response.raise_for_status()
+            text = await response.text()
+
+        commits = await asyncio.to_thread(json.loads, text)
         if not commits:
             break
 
-        all_commits.extend(commits)
-        page += 1
+        reached_known = False
+        for commit in commits:
+            commit_timestamp = commit["commit"]["committer"]["date"]
+            if already_downloaded(commit_timestamp):
+                reached_known = True
+                break
+            all_commits.append(commit)
 
-    await session.close()
+        if reached_known:
+            break
+
+        page += 1
 
     return all_commits
 
 def format_commit_timestamp(commit_timestamp):
     try:
-        formatted_timestamp = datetime.strptime(commit_timestamp, "%Y-%m-%dT%H:%M:%S.%fZ").strftime("%Y-%m-%dT%H.%M.%S.%f")[:-3]
+        formatted_timestamp = datetime.strptime(commit_timestamp, "%Y-%m-%dT%H:%M:%S.%fZ").strftime("%Y-%m-%dT%H.%M.%S")
     except ValueError:
         formatted_timestamp = datetime.strptime(commit_timestamp, "%Y-%m-%dT%H:%M:%S%z").strftime("%Y-%m-%dT%H.%M.%S")
     
     return formatted_timestamp
 
-async def download_file_at_commit(commit_sha, commit_timestamp):
+def _write_file(file_path: str, content: str):
+    if not os.path.exists(DOWNLOAD_DIR):
+        os.makedirs(DOWNLOAD_DIR)
+    with open(file_path, 'w', encoding='utf-8') as f:
+        f.write(content)
+
+async def download_file_at_commit(session: aiohttp.ClientSession, commit_sha, commit_timestamp):
     headers = {}
     if GITHUB_TOKEN:
         headers["Authorization"] = f"token {GITHUB_TOKEN}"
 
-    session = aiohttp.ClientSession()
-    
     raw_url = f"https://raw.githubusercontent.com/{REPO_OWNER}/{REPO_NAME}/{commit_sha}/{FILE_PATH}"
     logging.debug(f'[GET] {raw_url}')
-    response = await session.get(raw_url, headers=headers)
-    response.raise_for_status()
-
-    if not os.path.exists(DOWNLOAD_DIR):
-        os.makedirs(DOWNLOAD_DIR)
+    async with session.get(raw_url, headers=headers) as response:
+        response.raise_for_status()
+        text = await response.text()
 
     formatted_timestamp = format_commit_timestamp(commit_timestamp)
     file_name = f"spark-tracks_{formatted_timestamp}.json"
     file_path = os.path.join(DOWNLOAD_DIR, file_name)
 
-    # Save the file
-    with open(file_path, 'w', encoding='utf-8') as f:
-        f.write(await response.text())
-
-    await session.close()
+    await asyncio.to_thread(_write_file, file_path, text)
 
     logging.debug(f"Downloaded: {file_name}")
 
@@ -93,17 +98,17 @@ def already_downloaded(commit_timestamp):
     return os.path.exists(file_path)
 
 async def main():
-    commit_history = await get_commit_history()
-    
-    
-    for commit in commit_history:
-        commit_sha = commit["sha"]
-        commit_timestamp = commit["commit"]["committer"]["date"]
+    async with aiohttp.ClientSession() as session:
+        commit_history = await get_commit_history(session)
 
-        if already_downloaded(commit_timestamp):
-            continue
+        for commit in commit_history:
+            commit_sha = commit["sha"]
+            commit_timestamp = commit["commit"]["committer"]["date"]
 
-        await download_file_at_commit(commit_sha, commit_timestamp)
+            if already_downloaded(commit_timestamp):
+                continue
+
+            await download_file_at_commit(session, commit_sha, commit_timestamp)
 
 if __name__ == "__main__":
     # main()
