@@ -554,28 +554,8 @@ class FestivalTracker(commands.AutoShardedBot):
             await ctx.reply(f"```{text}```")
 
         @self.command()
-        async def vbucks(ctx: commands.Context):
-            """Starts a dynamic button."""
-
-            view = discord.ui.View(timeout=None)
-            view.add_item(PreviewButton("nevergonnagiveyouup"))
-            await ctx.reply(f"Congrats, {ctx.author.mention}! You won **42069 V-Bucks**! Preview your code below!", view=view)
-
-        @self.command()
         async def licensing(ctx: commands.Context):
             await ctx.send("Licensing is hard")
-
-        @self.command()
-        async def feet(ctx: commands.Context):
-            await ctx.message.add_reaction("👣")
-
-        @self.command()
-        async def kaora(ctx: commands.Context):
-            await ctx.send("<@957611254590087189>")
-
-        @self.command()
-        async def clover(ctx: commands.Context):
-            await ctx.send("<@658385928653504523>")
             
         @self.command()
         async def equinox(ctx: commands.Context):
